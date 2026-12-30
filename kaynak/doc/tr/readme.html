@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>E Mail Kılavuzu</title>
+</head>
+<body>
+<h1>E Mail Kılavuzu</h1>
+<p>E Mail, e-posta hesaplarınızı NVDA içinden sade bir pencereyle kullanmanızı sağlar. Birden çok hesap ekleyebilirsiniz. Açmak için <strong>NVDA+Shift+nokta</strong> tuşlarına basın veya NVDA menüsünde Araçlar, E Mail öğesini seçin.</p>
+
+<h2>Gmail hesabı ekleme (önerilen yol)</h2>
+<p>Google'ın 16 harfli uygulama şifresi kullanılır. Giriş, siz şifreyi iptal edene veya Google hesap şifrenizi değiştirene kadar geçerli kalır.</p>
+<ol>
+<li>Ekleyeceğiniz hesapta <a href="https://myaccount.google.com/signinoptions/twosv">2 Adımlı Doğrulama</a> açık olmalıdır.</li>
+<li>Hesaplar menüsünden Hesap ekle'yi, sonra "Gmail (uygulama şifresiyle)" seçeneğini seçin.</li>
+<li>E-posta adresinizi yazın ve "Uygulama şifresi sayfasını aç" düğmesine basın.</li>
+<li>Sayfanın doğru hesapla açıldığını denetleyin. Uygulama adına "E Mail" yazıp Oluştur'a basın ve 16 harfli şifreyi kopyalayın.</li>
+<li>Eklentiye dönüp şifreyi yapıştırın ve Tamam'a basın.</li>
+</ol>
+<p>Hesap daha önce tarayıcıdan girişle eklendiyse kaldırmanız gerekmez; aynı adresi bu yolla ekleyince yenisi eskisinin yerine geçer.</p>
+
+<h2>Diğer yol: tarayıcıdan giriş için Google kaydı</h2>
+<p>Uygulama şifresi kullanıyorsanız bu bölümü atlayın. Bu işlem bir kez yapılır ve ücretsizdir. Aynı kayıt bütün Gmail hesaplarınız için geçerlidir. Google sayfalarındaki adlar zamanla değişebilir.</p>
+<ol>
+<li><a href="https://console.cloud.google.com/projectcreate">Google Cloud proje oluşturma sayfasını</a> açın, proje adına "E Mail" yazıp oluşturun.</li>
+<li><a href="https://console.cloud.google.com/apis/library/gmail.googleapis.com">Gmail API sayfasını</a> açın, üstte "E Mail" projesinin seçili olduğunu denetleyin ve Etkinleştir düğmesine basın.</li>
+<li><a href="https://console.cloud.google.com/auth/overview">Google Auth Platform sayfasını</a> açıp Başlayın düğmesine basın. Uygulama adına "E Mail" yazın, kendi adresinizi seçin, kitle olarak Harici'yi işaretleyin ve tamamlayın.</li>
+<li><a href="https://console.cloud.google.com/auth/audience">Kitle sayfasında</a> Uygulamayı yayınla düğmesine basın. Google bunun için ana sayfa ve gizlilik politikası adresi isteyebilir. Yayınlayamazsanız aynı sayfada hesaplarınızı test kullanıcısı olarak ekleyin. "Test" durumunda kalırsa girişiniz 7 günde bir sona erer.</li>
+<li><a href="https://console.cloud.google.com/auth/clients">İstemciler sayfasında</a> İstemci oluştur'a basın. Uygulama türü olarak <strong>Masaüstü uygulaması</strong> seçin ve oluşturun.</li>
+<li>Açılan pencerede JSON dosyasını indirin. Pencereyi kapatınca gizli anahtar yeniden gösterilmeyebilir, bu yüzden dosyayı hemen indirin.</li>
+</ol>
+<p>Bu dosyayı kimseyle paylaşmayın. Eklenti dosyayı okuyup şifreli olarak saklar; hesabınızı ekledikten sonra indirdiğiniz dosyayı silebilirsiniz.</p>
+
+<h2>Tarayıcıdan girişle hesap ekleme</h2>
+<ol>
+<li>E Mail penceresinde Alt tuşuna basın, Hesaplar menüsünden Hesap ekle'yi, sonra "Gmail (tarayıcıdan girişle)" seçeneğini seçin.</li>
+<li>İlk seferde sorulduğunda Evet'e basıp Google kayıt dosyasını seçin.</li>
+<li>Tarayıcınızda Google giriş sayfası açılır. Hesabınıza girin.</li>
+<li>Google "Bu uygulama doğrulanmadı" uyarısı gösterir. Uygulama kendi kaydınız olduğu için Gelişmiş'e, ardından E Mail'e git bağlantısına basabilirsiniz.</li>
+<li>Gmail izin kutusu varsa işaretleyin ve Devam'a basın.</li>
+<li>"Giriş tamamlandı" sayfasını görünce E Mail penceresine dönün.</li>
+</ol>
+<p>Şifrenizi yalnızca Google'ın sayfasına yazarsınız; eklenti şifrenizi görmez. Başka hesap eklemek için aynı adımları yineleyin.</p>
+
+<h2>Yandex hesabı ekleme</h2>
+<p>Normal Yandex şifreniz değil, Yandex'ten alacağınız uygulama şifresi kullanılır. Yandex sayfalarındaki adlar zamanla değişebilir.</p>
+<ol>
+<li>Tarayıcıda <a href="https://mail.yandex.com/#setup/client">Yandex Mail ayarlarını</a> açın ve ekleyeceğiniz hesapla girin. Bütün ayarların listesi açılırsa "E-posta istemcileri" bağlantısına girin.</li>
+<li>"Posta istemcisinin e-posta kutusuna erişmesine izin verin" altındaki IMAP seçeneğini ve "IMAP ile giriş yöntemi" altındaki "Uygulama şifreleri" seçeneğini işaretleyip kaydedin.</li>
+<li>E Mail penceresinde Hesaplar menüsünden Hesap ekle'yi, sonra "Yandex" seçeneğini seçin.</li>
+<li>E-posta adresinizi yazın ve "Uygulama şifresi sayfasını aç" düğmesine basın.</li>
+<li>Açılan sayfada uygulama şifresi oluşturmayı seçin. Tür olarak e-postayı (İngilizce sayfada "Mail") seçin, ada "E Mail" yazın ve İleri'ye basın.</li>
+<li>Gösterilen şifreyi hemen kopyalayın; Yandex şifreyi yalnızca bir kez gösterir.</li>
+<li>Eklentiye dönüp şifreyi yapıştırın ve Tamam'a basın.</li>
+</ol>
+<p>Yandex, yeni uygulama şifresinin 2-3 saat sonra etkinleşebileceğini belirtir. Giriş yapılamazsa şifreyi güvenli bir yerde saklayıp daha sonra yeniden deneyin.</p>
+
+<h2>Yahoo hesabı ekleme</h2>
+<p>Normal Yahoo şifreniz değil, Yahoo'dan alacağınız uygulama şifresi kullanılır. Yahoo sayfalarındaki adlar zamanla değişebilir.</p>
+<ol>
+<li>E Mail penceresinde Hesaplar menüsünden Hesap ekle'yi, sonra "Yahoo" seçeneğini seçin.</li>
+<li>E-posta adresinizi yazın ve "Uygulama şifresi sayfasını aç" düğmesine basın.</li>
+<li>Açılan <a href="https://login.yahoo.com/account/security">Yahoo hesap güvenliği sayfasında</a> ekleyeceğiniz hesapla girin.</li>
+<li>Uygulama şifresi oluşturma seçeneğine (İngilizce sayfada "External connections" başlığı altında "Create app password") basın.</li>
+<li>Uygulama adına "E Mail" yazın, şifreyi oluşturan düğmeye (İngilizce sayfada "Generate password") basın ve gösterilen şifreyi kopyalayın.</li>
+<li>Eklentiye dönüp şifreyi yapıştırın ve Tamam'a basın.</li>
+</ol>
+<p>Yahoo uygulama şifresini her hesaba sunmaz. Sayfada bu seçenek yoksa hesabınız için kullanılamıyordur. Yahoo, sayfayı gizli pencerede değil, hesabınıza birkaç gündür girdiğiniz tarayıcıda açmanızı önerir.</p>
+
+<h2>iCloud hesabı ekleme</h2>
+<p>Apple hesabınızın şifresi değil, Apple'dan alacağınız uygulamaya özgü parola kullanılır. Apple hesabınızda iki faktörlü kimlik doğrulama açık olmalıdır. Apple sayfalarındaki adlar zamanla değişebilir.</p>
+<ol>
+<li>E Mail penceresinde Hesaplar menüsünden Hesap ekle'yi, sonra "iCloud" seçeneğini seçin.</li>
+<li>iCloud e-posta adresinizi yazın (örneğin @icloud.com ile biten adres) ve "Uygulama şifresi sayfasını aç" düğmesine basın.</li>
+<li>Açılan <a href="https://account.apple.com/account/manage">Apple hesabı sayfasında</a> hesabınıza girin.</li>
+<li>"Giriş Yapma ve Güvenlik" bölümünde "Uygulamaya Özgü Parolalar"ı seçin.</li>
+<li>"Uygulamaya özgü parola oluştur"u seçin, ada "E Mail" yazın ve ekrandaki adımları tamamlayın.</li>
+<li>Gösterilen parolayı kopyalayın. Eklentiye dönüp yapıştırın ve Tamam'a basın.</li>
+</ol>
+<p>Apple hesabınızın ana şifresini değiştirirseniz uygulamaya özgü parolalar iptal olur. O zaman yeni bir parola alıp hesabı yeniden ekleyin.</p>
+
+<h2>Diğer hesaplar</h2>
+<p>Listede olmayan bir IMAP hesabı için Hesap ekle penceresinde Diğer'i seçip adresinizi ve şifrenizi yazın. Bazı sağlayıcılar burada da normal şifre yerine uygulama şifresi ister. Sunucu alanlarını boş bırakırsanız eklenti sunucuyu alan adınızdan bulmaya çalışır; bunun için yalnızca alan adı Mozilla'nın veritabanına sorulur. Outlook ve Hotmail henüz desteklenmiyor.</p>
+
+<h2>Pencere</h2>
+<p>Tab tuşuyla üç alan arasında gezilir:</p>
+<ul>
+<li><strong>Klasörler:</strong> En üstte bütün hesapların e-postalarını birlikte gösteren "Tüm gelen kutuları" vardır. Altında her hesap ayrı ayrı yer alır. Bir hesabın klasörlerini Sağ ok ile açın.</li>
+<li><strong>E-postalar:</strong> Seçili klasördeki e-postalar. Enter, e-postayı web sayfası gibi açar; başlıklar ve bağlantılar arasında NVDA tuşlarıyla gezebilirsiniz.</li>
+<li><strong>E-posta metni:</strong> Seçili e-postanın düz metni. İmleç metnin başındadır; yukarı ok ile kimden ve konu bilgilerine ulaşırsınız.</li>
+</ul>
+<p>Bir e-posta, metnine girdiğinizde veya Enter ile açtığınızda okundu sayılır. Listede gezinmek okundu yapmaz.</p>
+
+<h2>Kısayollar</h2>
+<table>
+<caption>Ana pencere</caption>
+<thead><tr><th scope="col">Tuş</th><th scope="col">İşlev</th></tr></thead>
+<tbody>
+<tr><td>Ctrl+N</td><td>Yeni e-posta</td></tr>
+<tr><td>Ctrl+R</td><td>Yanıtla</td></tr>
+<tr><td>Ctrl+Shift+R</td><td>Tümünü yanıtla</td></tr>
+<tr><td>Ctrl+Shift+F</td><td>İlet</td></tr>
+<tr><td>Ctrl+U</td><td>Okundu veya okunmadı yap</td></tr>
+<tr><td>Ctrl+S</td><td>Ekleri kaydet</td></tr>
+<tr><td>Delete</td><td>Çöp kutusuna taşı (listede)</td></tr>
+<tr><td>Ctrl+Z</td><td>Son silmeyi geri al</td></tr>
+<tr><td>Shift+ok, Ctrl+A</td><td>Birden çok e-posta seç (listede)</td></tr>
+<tr><td>Ctrl+F</td><td>Ara. Seçili hesapta, "Tüm gelen kutuları" seçiliyse bütün hesaplarda arar.</td></tr>
+<tr><td>F5</td><td>Yenile</td></tr>
+<tr><td>Shift+F5</td><td>Daha eski e-postaları getir</td></tr>
+<tr><td>F1</td><td>Bu kılavuz</td></tr>
+<tr><td>Escape</td><td>Aramadan çık, metinden listeye dön veya pencereyi kapat</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Yazma penceresi</caption>
+<thead><tr><th scope="col">Tuş</th><th scope="col">İşlev</th></tr></thead>
+<tbody>
+<tr><td>Ctrl+Enter</td><td>Gönder</td></tr>
+<tr><td>Ctrl+S</td><td>Taslak olarak kaydet</td></tr>
+<tr><td>Delete</td><td>Seçili eki kaldır (ekler listesinde)</td></tr>
+<tr><td>Escape</td><td>Kapat; yazdıklarınız varsa taslak olarak kaydetmeyi sorar</td></tr>
+</tbody>
+</table>
+<p>Birden çok alıcıyı virgül veya noktalı virgülle ayırın. Açma kısayolunu NVDA menüsü, Tercihler, Girdi Hareketleri penceresinden değiştirebilirsiniz. NVDA'nın dizüstü klavye düzeninde NVDA+Shift+nokta geçerli satırı okuma komutudur; o düzeni kullanıyorsanız başka bir kısayol atayın.</p>
+
+<h2>Ayarlar</h2>
+<p>Diğer menüsündeki Ayarlar penceresinde üç seçenek vardır: yeni e-posta bildirimi (kapalı, sesle, konuşarak), listelenecek e-posta sayısı ve imza. Yeni e-postalar dakikada bir denetlenir.</p>
+
+<h2>Bilinmesi gerekenler</h2>
+<ul>
+<li>E-postalar bilgisayara kaydedilmez; bu yüzden internet bağlantısı gerekir.</li>
+<li>Giriş anahtarları Windows hesabınıza bağlı olarak şifrelenir. Başka bilgisayarda hesapları yeniden eklemeniz gerekir.</li>
+<li>Resimler gösterilmez, yalnızca açıklamaları okunur. Böylece gönderen, e-postayı açtığınızı resimlerle izleyemez.</li>
+<li>E-postalar düz metin olarak yazılır. Web'de biçimlendirilmiş bir taslağı burada kaydederseniz biçimi kaybolur.</li>
+<li>Yazdıklarınız dakikada bir sessizce Taslaklar'a kaydedilir. Pencereyi kapatırken Hayır derseniz otomatik oluşturulan taslak silinir. Var olan bir taslağı açtıysanız son otomatik kayıt kalır. Ekler 5 MB'yi aşarsa otomatik kayıt yapılmaz; Ctrl+S ile kendiniz kaydedin.</li>
+<li>Toplam ek boyutu yaklaşık 18 MB'yi geçemez.</li>
+</ul>
+
+<h2>Lisans</h2>
+<p>Telif hakkı © 2026 Merve Karakol.</p>
+<p>E Mail özgür yazılımdır. GNU Genel Kamu Lisansı (GPL) sürüm 2 koşullarıyla kullanabilir, değiştirebilir ve dağıtabilirsiniz. Hiçbir garanti verilmez. Lisansın tam metni eklentinin LICENSE.txt dosyasındadır; <a href="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html">GNU sitesinden de okuyabilirsiniz (İngilizce)</a>.</p>
+<p>Eklentideki imaplib ve smtplib modülleri Python'dan alınmıştır ve Python lisansına tabidir. Bu lisansın metni vendor klasöründeki PYTHON_LICENSE.txt dosyasındadır.</p>
+</body>
+</html>

@@ -1,0 +1,871 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: eMail 0.3.0\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: __init__.py
+msgid "E Mail"
+msgstr "E Mail"
+
+#: __init__.py
+msgid "&E Mail"
+msgstr "&E Mail"
+
+#: __init__.py
+msgid "Opens the E Mail window"
+msgstr "Öffnet das E Mail-Fenster"
+
+#: __init__.py
+msgid "E Mail could not be opened. See the NVDA log for details."
+msgstr "E Mail konnte nicht geöffnet werden. Einzelheiten stehen im NVDA-Protokoll."
+
+#: common.py
+msgid "An unexpected error occurred. See the NVDA log for details."
+msgstr "Ein unerwarteter Fehler ist aufgetreten. Einzelheiten stehen im NVDA-Protokoll."
+
+#: compose_window.py
+msgid "&To:"
+msgstr "&An:"
+
+#: compose_window.py
+msgid "&Cc:"
+msgstr "&Cc:"
+
+#: compose_window.py
+msgid "&Bcc:"
+msgstr "&Bcc:"
+
+#: compose_window.py
+msgid "&Subject:"
+msgstr "B&etreff:"
+
+#: compose_window.py
+msgid "Sending"
+msgstr "Wird gesendet"
+
+#: compose_window.py
+msgid "&From:"
+msgstr "&Von:"
+
+#: compose_window.py
+msgid "A&dd attachment..."
+msgstr "Anhang h&inzufügen..."
+
+#: compose_window.py
+msgid "&Remove attachment"
+msgstr "Anhan&g entfernen"
+
+#: compose_window.py
+msgid "Send (Ctrl+Enter)"
+msgstr "Senden (Strg+Eingabe)"
+
+#: compose_window.py
+msgid "Sa&ve as draft"
+msgstr "Als Entwurf &speichern"
+
+#: compose_window.py
+msgid "C&ancel"
+msgstr "Abb&rechen"
+
+#: compose_window.py
+msgid "Select files to attach"
+msgstr "Dateien zum Anhängen auswählen"
+
+#: compose_window.py
+msgid "No attachment to remove"
+msgstr "Kein Anhang zum Entfernen vorhanden"
+
+#: compose_window.py
+msgid "Draft saved"
+msgstr "Entwurf gespeichert"
+
+#: compose_window.py
+msgid "Operation in progress, please wait"
+msgstr "Vorgang läuft, bitte warten"
+
+#: compose_window.py
+msgid "Save what you have written as a draft?"
+msgstr "Möchten Sie das Geschriebene als Entwurf speichern?"
+
+#: compose_window.py
+msgid "Reply"
+msgstr "Antworten"
+
+#: compose_window.py
+msgid "Forward"
+msgstr "Weiterleiten"
+
+#: compose_window.py
+msgid "Draft"
+msgstr "Entwurf"
+
+#: compose_window.py
+msgid "&Message:"
+msgstr "Nac&hricht:"
+
+#: compose_window.py
+msgid "Attac&hments:"
+msgstr "A&nhänge:"
+
+#: compose_window.py
+msgid "The selected file could not be read."
+msgstr "Die ausgewählte Datei konnte nicht gelesen werden."
+
+#: compose_window.py
+msgid "Files added: {sayi}"
+msgstr "Hinzugefügte Dateien: {sayi}"
+
+#: compose_window.py
+msgid "{ad} removed"
+msgstr "{ad} entfernt"
+
+#: compose_window.py
+msgid "The subject is empty. Send anyway?"
+msgstr "Der Betreff ist leer. Trotzdem senden?"
+
+#: compose_window.py
+msgid "Email sent"
+msgstr "E-Mail gesendet"
+
+#: compose_window.py
+msgid "The draft could not be saved automatically"
+msgstr "Der Entwurf konnte nicht automatisch gespeichert werden"
+
+#: compose_window.py
+msgid "New email"
+msgstr "Neue E-Mail"
+
+#: compose_window.py
+msgid "The email was sent, but there was a problem. {uyari}"
+msgstr "Die E-Mail wurde gesendet, aber es gab ein Problem. {uyari}"
+
+#: dialogs.py
+msgid "Gmail (with app password)"
+msgstr "Gmail (mit App-Passwort)"
+
+#: dialogs.py
+msgid "Gmail (browser sign-in)"
+msgstr "Gmail (Anmeldung im Browser)"
+
+#: dialogs.py
+msgid "Other"
+msgstr "Andere"
+
+#: dialogs.py
+msgid "Off"
+msgstr "Aus"
+
+#: dialogs.py
+msgid "Sound"
+msgstr "Ton"
+
+#: dialogs.py
+msgid "Speech"
+msgstr "Sprachausgabe"
+
+#: dialogs.py
+msgid "&Email address:"
+msgstr "&E-Mail-Adresse:"
+
+#: dialogs.py
+msgid "Checking account"
+msgstr "Konto wird überprüft"
+
+#: dialogs.py
+msgid "The user guide could not be found."
+msgstr "Das Benutzerhandbuch wurde nicht gefunden."
+
+#: dialogs.py
+msgid "Select the Google registration file"
+msgstr "Google-Registrierungsdatei auswählen"
+
+#: dialogs.py
+msgid "Select your email provider:"
+msgstr "Wählen Sie Ihren E-Mail-Anbieter:"
+
+#: dialogs.py
+msgid "Add account"
+msgstr "Konto hinzufügen"
+
+#: dialogs.py
+msgid "Adding a Gmail account requires a Google registration file once.\nIf you have the file, press Yes to select it. To read how to get it, press No."
+msgstr "Zum Hinzufügen eines Gmail-Kontos wird einmalig eine Google-Registrierungsdatei benötigt.\nWenn Sie die Datei haben, wählen Sie Ja, um sie auszuwählen. Um zu lesen, wie Sie sie erhalten, wählen Sie Nein."
+
+#: dialogs.py
+msgid "Settings"
+msgstr "Einstellungen"
+
+#: dialogs.py
+msgid "Add Gmail account"
+msgstr "Gmail-Konto hinzufügen"
+
+#: dialogs.py
+msgid "The Google sign-in page is opening in your browser. Sign in to your account there and grant permission. This window will close by itself when finished."
+msgstr "Die Google-Anmeldeseite wird in Ihrem Browser geöffnet. Melden Sie sich dort an und erteilen Sie die Berechtigung. Dieses Fenster schließt sich danach von selbst."
+
+#: dialogs.py
+msgid "Cancel"
+msgstr "Abbrechen"
+
+#: dialogs.py
+msgid "&App password:"
+msgstr "&App-Passwort:"
+
+#: dialogs.py
+msgid "&Password:"
+msgstr "&Passwort:"
+
+#: dialogs.py
+msgid "&Incoming server (detected if left blank):"
+msgstr "P&osteingangsserver (wird ermittelt, wenn leer):"
+
+#: dialogs.py
+msgid "&Outgoing server (detected if left blank):"
+msgstr "Po&stausgangsserver (wird ermittelt, wenn leer):"
+
+#: dialogs.py
+msgid "Enter a valid email address."
+msgstr "Geben Sie eine gültige E-Mail-Adresse ein."
+
+#: dialogs.py
+msgid "Enter the password."
+msgstr "Geben Sie das Passwort ein."
+
+#: dialogs.py
+msgid "This is not a valid Google registration file. Make sure you selected \"Desktop app\" as the client type on Google."
+msgstr "Dies ist keine gültige Google-Registrierungsdatei. Stellen Sie sicher, dass Sie bei Google als Clienttyp \"Desktop-App\" ausgewählt haben."
+
+#: dialogs.py
+msgid "&New email notification:"
+msgstr "&Benachrichtigung bei neuen E-Mails:"
+
+#: dialogs.py
+msgid "Number &of emails to list:"
+msgstr "&Anzahl der aufzulistenden E-Mails:"
+
+#: dialogs.py
+msgid "&Signature:"
+msgstr "&Signatur:"
+
+#: dialogs.py
+msgid "Ope&n app password page"
+msgstr "Seite &für App-Passwörter öffnen"
+
+#: dialogs.py
+msgid "Google registration file"
+msgstr "Google-Registrierungsdatei"
+
+#: dialogs.py
+msgid "{adres} added"
+msgstr "{adres} hinzugefügt"
+
+#: dialogs.py
+msgid "Add account: {ad}"
+msgstr "Konto hinzufügen: {ad}"
+
+#: gmail.py
+msgid "Inbox"
+msgstr "Posteingang"
+
+#: gmail.py
+msgid "Starred"
+msgstr "Markiert"
+
+#: gmail.py
+msgid "Sent"
+msgstr "Gesendet"
+
+#: gmail.py
+msgid "Drafts"
+msgstr "Entwürfe"
+
+#: gmail.py
+msgid "All Mail"
+msgstr "Alle Nachrichten"
+
+#: gmail.py
+msgid "Spam"
+msgstr "Spam"
+
+#: gmail.py
+msgid "Trash"
+msgstr "Papierkorb"
+
+#: gmail.py
+msgid "Google's per-minute request limit was reached. Wait a minute and refresh with F5."
+msgstr "Das Google-Limit für Anfragen pro Minute wurde erreicht. Warten Sie eine Minute und aktualisieren Sie mit F5."
+
+#: gmail.py
+msgid "The Google sign-in is not valid. Add the account again."
+msgstr "Die Google-Anmeldung ist ungültig. Fügen Sie das Konto erneut hinzu."
+
+#: gmail.py
+msgid "The Gmail API is not enabled in your Google project. See the setup steps in the user guide."
+msgstr "Die Gmail-API ist in Ihrem Google-Projekt nicht aktiviert. Beachten Sie die Einrichtungsschritte im Benutzerhandbuch."
+
+#: gmail.py
+msgid "The email was not found. It may have been deleted or moved."
+msgstr "Die E-Mail wurde nicht gefunden. Möglicherweise wurde sie gelöscht oder verschoben."
+
+#: gmail.py
+msgid "The draft was not found. Refresh the list."
+msgstr "Der Entwurf wurde nicht gefunden. Aktualisieren Sie die Liste."
+
+#: gmail.py
+msgid "The sign-in information for this account could not be read. Add the account again."
+msgstr "Die Anmeldedaten dieses Kontos konnten nicht gelesen werden. Fügen Sie das Konto erneut hinzu."
+
+#: gmail.py
+msgid "Gmail error {kod}. {ayrinti}"
+msgstr "Gmail-Fehler {kod}. {ayrinti}"
+
+#: gmail.py
+msgid "unnamed attachment"
+msgstr "unbenannter Anhang"
+
+#: gmail.py
+msgid "forwarded email"
+msgstr "weitergeleitete E-Mail"
+
+#: google_login.py
+msgid "Sign-in complete"
+msgstr "Anmeldung abgeschlossen"
+
+#: google_login.py
+msgid "You can close this tab and return to the E Mail window."
+msgstr "Sie können diesen Tab schließen und zum E Mail-Fenster zurückkehren."
+
+#: google_login.py
+msgid "Not signed in"
+msgstr "Nicht angemeldet"
+
+#: google_login.py
+msgid "Permission was not granted. You can close this tab and try again from the E Mail window."
+msgstr "Die Berechtigung wurde nicht erteilt. Sie können diesen Tab schließen und es im E Mail-Fenster erneut versuchen."
+
+#: google_login.py
+msgid "Permission to access the Google account was not granted."
+msgstr "Der Zugriff auf das Google-Konto wurde nicht erlaubt."
+
+#: google_login.py
+msgid "The Gmail access permission was not checked. Try again and check the permission box."
+msgstr "Die Gmail-Zugriffsberechtigung wurde nicht aktiviert. Versuchen Sie es erneut und aktivieren Sie das Kontrollkästchen."
+
+#: google_login.py
+msgid "Google did not provide a permanent sign-in key. Try again."
+msgstr "Google hat keinen dauerhaften Anmeldeschlüssel bereitgestellt. Versuchen Sie es erneut."
+
+#: google_login.py
+msgid "The Google session has expired or permission was removed. Add the account again."
+msgstr "Die Google-Sitzung ist abgelaufen oder die Berechtigung wurde entzogen. Fügen Sie das Konto erneut hinzu."
+
+#: google_login.py
+msgid "The Google app registration is not valid. Select the Google registration file again."
+msgstr "Die Google-App-Registrierung ist ungültig. Wählen Sie die Google-Registrierungsdatei erneut aus."
+
+#: google_login.py
+msgid "Sign-in was not completed within five minutes. Try again."
+msgstr "Die Anmeldung wurde nicht innerhalb von fünf Minuten abgeschlossen. Versuchen Sie es erneut."
+
+#: google_login.py
+msgid "Google sign-in did not respond (error {kod})."
+msgstr "Die Google-Anmeldung hat nicht geantwortet (Fehler {kod})."
+
+#: imap_account.py
+msgid "The required folder was not found in this account."
+msgstr "Der benötigte Ordner wurde in diesem Konto nicht gefunden."
+
+#: imap_account.py
+msgid "The folder has changed on the server. Refresh with F5 and try again."
+msgstr "Der Ordner wurde auf dem Server geändert. Aktualisieren Sie mit F5 und versuchen Sie es erneut."
+
+#: imap_account.py
+msgid "This server does not support undoing deletion. The email is in the Trash folder."
+msgstr "Dieser Server unterstützt das Rückgängigmachen des Löschens nicht. Die E-Mail befindet sich im Papierkorb."
+
+#: imap_account.py
+msgid "Could not sign in. Check the address and the app password."
+msgstr "Anmeldung fehlgeschlagen. Überprüfen Sie die Adresse und das App-Passwort."
+
+#: imap_account.py
+msgid "Could not sign in to the outgoing server. Check the app password."
+msgstr "Anmeldung am Postausgangsserver fehlgeschlagen. Überprüfen Sie das App-Passwort."
+
+#: imap_account.py
+msgid "These addresses were not accepted: {adresler}"
+msgstr "Diese Adressen wurden nicht akzeptiert: {adresler}"
+
+#: imap_account.py
+msgid "The draft was saved but could not be found on the server."
+msgstr "Der Entwurf wurde gespeichert, aber auf dem Server nicht gefunden."
+
+#: imap_account.py
+msgid "The email server rejected the request. {ayrinti}"
+msgstr "Der E-Mail-Server hat die Anfrage abgelehnt. {ayrinti}"
+
+#: imap_account.py
+msgid "Could not connect to the outgoing server: {sunucu}"
+msgstr "Keine Verbindung zum Postausgangsserver: {sunucu}"
+
+#: imap_account.py
+msgid "The server did not accept the recipient addresses: {adresler}"
+msgstr "Der Server hat die Empfängeradressen nicht akzeptiert: {adresler}"
+
+#: imap_account.py
+msgid "The email could not be sent. {ayrinti}"
+msgstr "Die E-Mail konnte nicht gesendet werden. {ayrinti}"
+
+#: imap_account.py
+msgid "Could not connect to the email server: {sunucu}"
+msgstr "Keine Verbindung zum E-Mail-Server: {sunucu}"
+
+#: main_window.py
+msgid "All inboxes"
+msgstr "Alle Posteingänge"
+
+#: main_window.py
+msgid "&Email"
+msgstr "&E-Mail"
+
+#: main_window.py
+msgid "&List"
+msgstr "&Liste"
+
+#: main_window.py
+msgid "&Accounts"
+msgstr "&Konten"
+
+#: main_window.py
+msgid "&More"
+msgstr "&Mehr"
+
+#: main_window.py
+msgid "Search results"
+msgstr "Suchergebnisse"
+
+#: main_window.py
+msgid "Refreshing"
+msgstr "Wird aktualisiert"
+
+#: main_window.py
+msgid "Loading"
+msgstr "Wird geladen"
+
+#: main_window.py
+msgid "all accounts"
+msgstr "alle Konten"
+
+#: main_window.py
+msgid "Searching"
+msgstr "Suche läuft"
+
+#: main_window.py
+msgid "Account removed"
+msgstr "Konto entfernt"
+
+#: main_window.py
+msgid "Unread"
+msgstr "Ungelesen"
+
+#: main_window.py
+msgid "(No subject)"
+msgstr "(Kein Betreff)"
+
+#: main_window.py
+msgid "Has attachment"
+msgstr "Mit Anhang"
+
+#: main_window.py
+msgid "{ad}, emails: {sayi}"
+msgstr "{ad}, E-Mails: {sayi}"
+
+#: main_window.py
+msgid "No accounts added"
+msgstr "Keine Konten hinzugefügt"
+
+#: main_window.py
+msgid "No older emails"
+msgstr "Keine älteren E-Mails"
+
+#: main_window.py
+msgid "Search"
+msgstr "Suchen"
+
+#: main_window.py
+msgid "No email selected"
+msgstr "Keine E-Mail ausgewählt"
+
+#: main_window.py
+msgid "Add an account first"
+msgstr "Fügen Sie zuerst ein Konto hinzu"
+
+#: main_window.py
+msgid "Opening draft"
+msgstr "Entwurf wird geöffnet"
+
+#: main_window.py
+msgid "Opening"
+msgstr "Wird geöffnet"
+
+#: main_window.py
+msgid "Marked as read"
+msgstr "Als gelesen markiert"
+
+#: main_window.py
+msgid "Marked as unread"
+msgstr "Als ungelesen markiert"
+
+#: main_window.py
+msgid "This email is already in the trash"
+msgstr "Diese E-Mail ist bereits im Papierkorb"
+
+#: main_window.py
+msgid "Deleted"
+msgstr "Gelöscht"
+
+#: main_window.py
+msgid "No emails left in the list"
+msgstr "Keine E-Mails mehr in der Liste"
+
+#: main_window.py
+msgid "No deletion to undo"
+msgstr "Kein Löschvorgang zum Rückgängigmachen"
+
+#: main_window.py
+msgid "Deletion in progress, try again shortly"
+msgstr "Löschvorgang läuft, versuchen Sie es gleich noch einmal"
+
+#: main_window.py
+msgid "Deletion undone"
+msgstr "Löschen rückgängig gemacht"
+
+#: main_window.py
+msgid "Select the account to remove:"
+msgstr "Wählen Sie das zu entfernende Konto:"
+
+#: main_window.py
+msgid "Remove account"
+msgstr "Konto entfernen"
+
+#: main_window.py
+msgid "The Google registration file was changed. You need to add your accounts again."
+msgstr "Die Google-Registrierungsdatei wurde geändert. Sie müssen Ihre Konten erneut hinzufügen."
+
+#: main_window.py
+msgid "Status"
+msgstr "Status"
+
+#: main_window.py
+msgid "Person"
+msgstr "Person"
+
+#: main_window.py
+msgid "Subject"
+msgstr "Betreff"
+
+#: main_window.py
+msgid "Date"
+msgstr "Datum"
+
+#: main_window.py
+msgid "Attachment"
+msgstr "Anhang"
+
+#: main_window.py
+msgid "Account"
+msgstr "Konto"
+
+#: main_window.py
+msgid "&Move to trash (Delete)"
+msgstr "&In den Papierkorb verschieben (Entf)"
+
+#: main_window.py
+msgid "&Add account..."
+msgstr "Konto &hinzufügen..."
+
+#: main_window.py
+msgid "&Remove account..."
+msgstr "&Konto entfernen..."
+
+#: main_window.py
+msgid "&Change Google registration file..."
+msgstr "&Google-Registrierungsdatei ändern..."
+
+#: main_window.py
+msgid "&Settings..."
+msgstr "&Einstellungen..."
+
+#: main_window.py
+msgid "Folders"
+msgstr "Ordner"
+
+#: main_window.py
+msgid "Emails"
+msgstr "E-Mails"
+
+#: main_window.py
+msgid "Email text"
+msgstr "E-Mail-Text"
+
+#: main_window.py
+msgid "You have not added an account yet. Would you like to add one now?"
+msgstr "Sie haben noch kein Konto hinzugefügt. Möchten Sie jetzt eines hinzufügen?"
+
+#: main_window.py
+msgid "{ad}, no emails"
+msgstr "{ad}, keine E-Mails"
+
+#: main_window.py
+msgid "Search: {metin}"
+msgstr "Suche: {metin}"
+
+#: main_window.py
+msgid "From: {kimden}\nTo: {kime}\nSubject: {konu}\n"
+msgstr "Von: {kimden}\nAn: {kime}\nBetreff: {konu}\n"
+
+#: main_window.py
+msgid "Email loaded"
+msgstr "E-Mail geladen"
+
+#: main_window.py
+msgid "&New email"
+msgstr "&Neue E-Mail"
+
+#: main_window.py
+msgid "&Reply"
+msgstr "&Antworten"
+
+#: main_window.py
+msgid "Reply &all"
+msgstr "A&llen antworten"
+
+#: main_window.py
+msgid "&Forward"
+msgstr "&Weiterleiten"
+
+#: main_window.py
+msgid "Mark as read &or unread"
+msgstr "Als &gelesen oder ungelesen markieren"
+
+#: main_window.py
+msgid "&Save attachments..."
+msgstr "An&hänge speichern..."
+
+#: main_window.py
+msgid "&Undo delete"
+msgstr "Löschen &rückgängig machen"
+
+#: main_window.py
+msgid "&Close"
+msgstr "&Schließen"
+
+#: main_window.py
+msgid "&Search..."
+msgstr "&Suchen..."
+
+#: main_window.py
+msgid "&Refresh"
+msgstr "&Aktualisieren"
+
+#: main_window.py
+msgid "&Load older emails"
+msgstr "&Ältere E-Mails laden"
+
+#: main_window.py
+msgid "&User guide"
+msgstr "&Benutzerhandbuch"
+
+#: main_window.py
+msgid "{ad}, unread: {sayi}"
+msgstr "{ad}, ungelesen: {sayi}"
+
+#: main_window.py
+msgid "Older emails added: {sayi}"
+msgstr "Hinzugefügte ältere E-Mails: {sayi}"
+
+#: main_window.py
+msgid "Person, subject or word to search for ({nerede}):"
+msgstr "Gesuchte Person, Betreff oder Wort ({nerede}):"
+
+#: main_window.py
+msgid "Attachments: {ekler}\n"
+msgstr "Anhänge: {ekler}\n"
+
+#: main_window.py
+msgid "(No text)"
+msgstr "(Kein Text)"
+
+#: main_window.py
+msgid "Emails deleted: {sayi}"
+msgstr "Gelöschte E-Mails: {sayi}"
+
+#: main_window.py
+msgid "The email could not be deleted. {neden}"
+msgstr "Die E-Mail konnte nicht gelöscht werden. {neden}"
+
+#: main_window.py
+msgid "Remove {adres} from the add-on? Your emails on the server will not be deleted."
+msgstr "{adres} aus der Erweiterung entfernen? Ihre E-Mails auf dem Server werden nicht gelöscht."
+
+#: main_window.py
+msgid "Emails selected: {sayi}"
+msgstr "Ausgewählte E-Mails: {sayi}"
+
+#: messages.py
+msgid "January"
+msgstr "Januar"
+
+#: messages.py
+msgid "February"
+msgstr "Februar"
+
+#: messages.py
+msgid "March"
+msgstr "März"
+
+#: messages.py
+msgid "April"
+msgstr "April"
+
+#: messages.py
+msgid "May"
+msgstr "Mai"
+
+#: messages.py
+msgid "June"
+msgstr "Juni"
+
+#: messages.py
+msgid "July"
+msgstr "Juli"
+
+#: messages.py
+msgid "August"
+msgstr "August"
+
+#: messages.py
+msgid "September"
+msgstr "September"
+
+#: messages.py
+msgid "October"
+msgstr "Oktober"
+
+#: messages.py
+msgid "November"
+msgstr "November"
+
+#: messages.py
+msgid "December"
+msgstr "Dezember"
+
+#: messages.py
+msgid "---------- Forwarded email ----------"
+msgstr "---------- Weitergeleitete E-Mail ----------"
+
+#: messages.py
+msgid "From"
+msgstr "Von"
+
+#: messages.py
+msgid "To"
+msgstr "An"
+
+#: messages.py
+msgid "Cc"
+msgstr "Cc"
+
+#: messages.py
+msgid "Attachments"
+msgstr "Anhänge"
+
+#: messages.py
+msgid "Enter at least one recipient."
+msgstr "Geben Sie mindestens einen Empfänger ein."
+
+#: messages.py
+msgid "The attachments are too large. Their total size cannot exceed about 18 MB."
+msgstr "Die Anhänge sind zu groß. Die Gesamtgröße darf etwa 18 MB nicht überschreiten."
+
+#: messages.py
+msgid "{kisi} wrote ({tarih}):"
+msgstr "{kisi} schrieb ({tarih}):"
+
+#: messages.py
+msgid "Today {saat}"
+msgstr "Heute {saat}"
+
+#: messages.py
+msgid "Yesterday {saat}"
+msgstr "Gestern {saat}"
+
+#: messages.py
+msgid "From: {deger}"
+msgstr "Von: {deger}"
+
+#: messages.py
+msgid "Date: {deger}"
+msgstr "Datum: {deger}"
+
+#: messages.py
+msgid "Subject: {deger}"
+msgstr "Betreff: {deger}"
+
+#: messages.py
+msgid "To: {deger}"
+msgstr "An: {deger}"
+
+#: messages.py
+msgid "Invalid email address: {adres}"
+msgstr "Ungültige E-Mail-Adresse: {adres}"
+
+#: messages.py
+msgid "The attachment could not be saved: {ad}"
+msgstr "Der Anhang konnte nicht gespeichert werden: {ad}"
+
+#: messages.py
+msgid "The attachment could not be read: {ad}"
+msgstr "Der Anhang konnte nicht gelesen werden: {ad}"
+
+#: net.py
+msgid "Could not connect to the internet. Check your connection and try again."
+msgstr "Keine Internetverbindung. Überprüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+
+#: notifier.py
+msgid "New email: {kisi}, {konu}"
+msgstr "Neue E-Mail: {kisi}, {konu}"
+
+#: notifier.py
+msgid "New emails: {sayi}"
+msgstr "Neue E-Mails: {sayi}"
+
+#: reader_window.py
+msgid "Downloading attachments"
+msgstr "Anhänge werden heruntergeladen"
+
+#: reader_window.py
+msgid "This email has no attachments"
+msgstr "Diese E-Mail hat keine Anhänge"
+
+#: reader_window.py
+msgid "Select the folder where the attachments will be saved"
+msgstr "Ordner zum Speichern der Anhänge auswählen"
+
+#: reader_window.py
+msgid "Attachments saved: {sayi}"
+msgstr "Gespeicherte Anhänge: {sayi}"
+
+#: reader_window.py
+msgid "The link could not be opened"
+msgstr "Der Link konnte nicht geöffnet werden"
+
+#: google_login.py
+msgid "en"
+msgstr "de"
+
+#: messages.py
+msgid "."
+msgstr ","

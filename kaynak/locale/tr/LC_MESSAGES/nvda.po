@@ -1,0 +1,871 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: eMail 0.3.0\n"
+"Language: tr\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: __init__.py
+msgid "E Mail"
+msgstr "E Mail"
+
+#: __init__.py
+msgid "&E Mail"
+msgstr "&E Mail"
+
+#: __init__.py
+msgid "Opens the E Mail window"
+msgstr "E Mail penceresini açar"
+
+#: __init__.py
+msgid "E Mail could not be opened. See the NVDA log for details."
+msgstr "E Mail açılamadı. Ayrıntılar NVDA günlüğünde."
+
+#: common.py
+msgid "An unexpected error occurred. See the NVDA log for details."
+msgstr "Beklenmeyen bir hata oluştu. Ayrıntılar NVDA günlüğünde."
+
+#: compose_window.py
+msgid "&To:"
+msgstr "&Kime:"
+
+#: compose_window.py
+msgid "&Cc:"
+msgstr "&Bilgi:"
+
+#: compose_window.py
+msgid "&Bcc:"
+msgstr "G&izli:"
+
+#: compose_window.py
+msgid "&Subject:"
+msgstr "K&onu:"
+
+#: compose_window.py
+msgid "Sending"
+msgstr "Gönderiliyor"
+
+#: compose_window.py
+msgid "&From:"
+msgstr "Kim&den:"
+
+#: compose_window.py
+msgid "A&dd attachment..."
+msgstr "Ek ek&le..."
+
+#: compose_window.py
+msgid "&Remove attachment"
+msgstr "Eki kaldı&r"
+
+#: compose_window.py
+msgid "Send (Ctrl+Enter)"
+msgstr "Gönder (Ctrl+Enter)"
+
+#: compose_window.py
+msgid "Sa&ve as draft"
+msgstr "&Taslak olarak kaydet"
+
+#: compose_window.py
+msgid "C&ancel"
+msgstr "Va&zgeç"
+
+#: compose_window.py
+msgid "Select files to attach"
+msgstr "Eklenecek dosyaları seçin"
+
+#: compose_window.py
+msgid "No attachment to remove"
+msgstr "Kaldırılacak ek yok"
+
+#: compose_window.py
+msgid "Draft saved"
+msgstr "Taslak kaydedildi"
+
+#: compose_window.py
+msgid "Operation in progress, please wait"
+msgstr "İşlem sürüyor, lütfen bekleyin"
+
+#: compose_window.py
+msgid "Save what you have written as a draft?"
+msgstr "Yazdıklarınız taslak olarak kaydedilsin mi?"
+
+#: compose_window.py
+msgid "Reply"
+msgstr "Yanıtla"
+
+#: compose_window.py
+msgid "Forward"
+msgstr "İlet"
+
+#: compose_window.py
+msgid "Draft"
+msgstr "Taslak"
+
+#: compose_window.py
+msgid "&Message:"
+msgstr "&Metin:"
+
+#: compose_window.py
+msgid "Attac&hments:"
+msgstr "&Ekler:"
+
+#: compose_window.py
+msgid "The selected file could not be read."
+msgstr "Seçilen dosya okunamadı."
+
+#: compose_window.py
+msgid "Files added: {sayi}"
+msgstr "{sayi} dosya eklendi"
+
+#: compose_window.py
+msgid "{ad} removed"
+msgstr "{ad} kaldırıldı"
+
+#: compose_window.py
+msgid "The subject is empty. Send anyway?"
+msgstr "Konu boş. Yine de gönderilsin mi?"
+
+#: compose_window.py
+msgid "Email sent"
+msgstr "E-posta gönderildi"
+
+#: compose_window.py
+msgid "The draft could not be saved automatically"
+msgstr "Otomatik taslak kaydı yapılamadı"
+
+#: compose_window.py
+msgid "New email"
+msgstr "Yeni e-posta"
+
+#: compose_window.py
+msgid "The email was sent, but there was a problem. {uyari}"
+msgstr "E-posta gönderildi, ancak bir sorun var. {uyari}"
+
+#: dialogs.py
+msgid "Gmail (with app password)"
+msgstr "Gmail (uygulama şifresiyle)"
+
+#: dialogs.py
+msgid "Gmail (browser sign-in)"
+msgstr "Gmail (tarayıcıdan girişle)"
+
+#: dialogs.py
+msgid "Other"
+msgstr "Diğer"
+
+#: dialogs.py
+msgid "Off"
+msgstr "Kapalı"
+
+#: dialogs.py
+msgid "Sound"
+msgstr "Sesle"
+
+#: dialogs.py
+msgid "Speech"
+msgstr "Konuşarak"
+
+#: dialogs.py
+msgid "&Email address:"
+msgstr "&E-posta adresi:"
+
+#: dialogs.py
+msgid "Checking account"
+msgstr "Hesap denetleniyor"
+
+#: dialogs.py
+msgid "The user guide could not be found."
+msgstr "Kılavuz bulunamadı."
+
+#: dialogs.py
+msgid "Select the Google registration file"
+msgstr "Google kayıt dosyasını seçin"
+
+#: dialogs.py
+msgid "Select your email provider:"
+msgstr "E-posta sağlayıcınızı seçin:"
+
+#: dialogs.py
+msgid "Add account"
+msgstr "Hesap ekle"
+
+#: dialogs.py
+msgid "Adding a Gmail account requires a Google registration file once.\nIf you have the file, press Yes to select it. To read how to get it, press No."
+msgstr "Gmail hesabı eklemek için bir kez Google kayıt dosyası gerekiyor.\nDosyanız hazırsa seçmek için Evet'e, nasıl alınacağını okumak için Hayır'a basın."
+
+#: dialogs.py
+msgid "Settings"
+msgstr "Ayarlar"
+
+#: dialogs.py
+msgid "Add Gmail account"
+msgstr "Gmail hesabı ekle"
+
+#: dialogs.py
+msgid "The Google sign-in page is opening in your browser. Sign in to your account there and grant permission. This window will close by itself when finished."
+msgstr "Tarayıcınızda Google giriş sayfası açılıyor. Orada hesabınıza girip izin verin. İşlem bitince bu pencere kendiliğinden kapanır."
+
+#: dialogs.py
+msgid "Cancel"
+msgstr "Vazgeç"
+
+#: dialogs.py
+msgid "&App password:"
+msgstr "&Uygulama şifresi:"
+
+#: dialogs.py
+msgid "&Password:"
+msgstr "&Şifre:"
+
+#: dialogs.py
+msgid "&Incoming server (detected if left blank):"
+msgstr "&Gelen sunucusu (boş bırakılırsa bulunur):"
+
+#: dialogs.py
+msgid "&Outgoing server (detected if left blank):"
+msgstr "Gi&den sunucusu (boş bırakılırsa bulunur):"
+
+#: dialogs.py
+msgid "Enter a valid email address."
+msgstr "Geçerli bir e-posta adresi yazın."
+
+#: dialogs.py
+msgid "Enter the password."
+msgstr "Şifreyi yazın."
+
+#: dialogs.py
+msgid "This is not a valid Google registration file. Make sure you selected \"Desktop app\" as the client type on Google."
+msgstr "Bu dosya geçerli bir Google kayıt dosyası değil. Google'da istemci türü olarak \"Masaüstü uygulaması\" seçtiğinizden emin olun."
+
+#: dialogs.py
+msgid "&New email notification:"
+msgstr "&Yeni e-posta bildirimi:"
+
+#: dialogs.py
+msgid "Number &of emails to list:"
+msgstr "&Listelenecek e-posta sayısı:"
+
+#: dialogs.py
+msgid "&Signature:"
+msgstr "İ&mza:"
+
+#: dialogs.py
+msgid "Ope&n app password page"
+msgstr "Uygulama şifresi &sayfasını aç"
+
+#: dialogs.py
+msgid "Google registration file"
+msgstr "Google kayıt dosyası"
+
+#: dialogs.py
+msgid "{adres} added"
+msgstr "{adres} eklendi"
+
+#: dialogs.py
+msgid "Add account: {ad}"
+msgstr "Hesap ekle: {ad}"
+
+#: gmail.py
+msgid "Inbox"
+msgstr "Gelen Kutusu"
+
+#: gmail.py
+msgid "Starred"
+msgstr "Yıldızlı"
+
+#: gmail.py
+msgid "Sent"
+msgstr "Gönderilenler"
+
+#: gmail.py
+msgid "Drafts"
+msgstr "Taslaklar"
+
+#: gmail.py
+msgid "All Mail"
+msgstr "Tüm Postalar"
+
+#: gmail.py
+msgid "Spam"
+msgstr "Spam"
+
+#: gmail.py
+msgid "Trash"
+msgstr "Çöp Kutusu"
+
+#: gmail.py
+msgid "Google's per-minute request limit was reached. Wait a minute and refresh with F5."
+msgstr "Google'ın dakikalık istek sınırına ulaşıldı. Bir dakika bekleyip F5 ile yenileyin."
+
+#: gmail.py
+msgid "The Google sign-in is not valid. Add the account again."
+msgstr "Google girişi geçersiz. Hesabı yeniden ekleyin."
+
+#: gmail.py
+msgid "The Gmail API is not enabled in your Google project. See the setup steps in the user guide."
+msgstr "Google projenizde Gmail API açık değil. Kılavuzdaki kurulum adımlarına bakın."
+
+#: gmail.py
+msgid "The email was not found. It may have been deleted or moved."
+msgstr "E-posta bulunamadı. Silinmiş veya taşınmış olabilir."
+
+#: gmail.py
+msgid "The draft was not found. Refresh the list."
+msgstr "Taslak bulunamadı. Listeyi yenileyin."
+
+#: gmail.py
+msgid "The sign-in information for this account could not be read. Add the account again."
+msgstr "Bu hesabın giriş bilgisi okunamadı. Hesabı yeniden ekleyin."
+
+#: gmail.py
+msgid "Gmail error {kod}. {ayrinti}"
+msgstr "Gmail hatası {kod}. {ayrinti}"
+
+#: gmail.py
+msgid "unnamed attachment"
+msgstr "adsız ek"
+
+#: gmail.py
+msgid "forwarded email"
+msgstr "iletilen e-posta"
+
+#: google_login.py
+msgid "Sign-in complete"
+msgstr "Giriş tamamlandı"
+
+#: google_login.py
+msgid "You can close this tab and return to the E Mail window."
+msgstr "Bu sekmeyi kapatıp E Mail penceresine dönebilirsiniz."
+
+#: google_login.py
+msgid "Not signed in"
+msgstr "Giriş yapılmadı"
+
+#: google_login.py
+msgid "Permission was not granted. You can close this tab and try again from the E Mail window."
+msgstr "İzin verilmedi. Bu sekmeyi kapatıp E Mail penceresinden yeniden deneyebilirsiniz."
+
+#: google_login.py
+msgid "Permission to access the Google account was not granted."
+msgstr "Google hesabına erişim izni verilmedi."
+
+#: google_login.py
+msgid "The Gmail access permission was not checked. Try again and check the permission box."
+msgstr "Gmail erişim izni işaretlenmemiş. Yeniden deneyip izin kutusunu işaretleyin."
+
+#: google_login.py
+msgid "Google did not provide a permanent sign-in key. Try again."
+msgstr "Google kalıcı giriş anahtarı vermedi. Yeniden deneyin."
+
+#: google_login.py
+msgid "The Google session has expired or permission was removed. Add the account again."
+msgstr "Google oturumunun süresi doldu veya izin kaldırıldı. Hesabı yeniden ekleyin."
+
+#: google_login.py
+msgid "The Google app registration is not valid. Select the Google registration file again."
+msgstr "Google uygulama kaydı geçerli değil. Google kayıt dosyasını yeniden seçin."
+
+#: google_login.py
+msgid "Sign-in was not completed within five minutes. Try again."
+msgstr "Giriş beş dakika içinde tamamlanmadı. Yeniden deneyin."
+
+#: google_login.py
+msgid "Google sign-in did not respond (error {kod})."
+msgstr "Google girişi yanıt vermedi (hata {kod})."
+
+#: imap_account.py
+msgid "The required folder was not found in this account."
+msgstr "Bu hesapta gerekli klasör bulunamadı."
+
+#: imap_account.py
+msgid "The folder has changed on the server. Refresh with F5 and try again."
+msgstr "Klasör sunucuda değişmiş. F5 ile yenileyip yeniden deneyin."
+
+#: imap_account.py
+msgid "This server does not support undoing deletion. The email is in the Trash folder."
+msgstr "Bu sunucu silmeyi geri almayı desteklemiyor. E-posta Çöp Kutusu klasöründe duruyor."
+
+#: imap_account.py
+msgid "Could not sign in. Check the address and the app password."
+msgstr "Giriş yapılamadı. Adresi ve uygulama şifresini denetleyin."
+
+#: imap_account.py
+msgid "Could not sign in to the outgoing server. Check the app password."
+msgstr "Gönderme sunucusuna giriş yapılamadı. Uygulama şifresini denetleyin."
+
+#: imap_account.py
+msgid "These addresses were not accepted: {adresler}"
+msgstr "Şu adresler kabul edilmedi: {adresler}"
+
+#: imap_account.py
+msgid "The draft was saved but could not be found on the server."
+msgstr "Taslak kaydedildi ama sunucuda bulunamadı."
+
+#: imap_account.py
+msgid "The email server rejected the request. {ayrinti}"
+msgstr "E-posta sunucusu isteği reddetti. {ayrinti}"
+
+#: imap_account.py
+msgid "Could not connect to the outgoing server: {sunucu}"
+msgstr "Gönderme sunucusuna bağlanılamadı: {sunucu}"
+
+#: imap_account.py
+msgid "The server did not accept the recipient addresses: {adresler}"
+msgstr "Sunucu alıcı adreslerini kabul etmedi: {adresler}"
+
+#: imap_account.py
+msgid "The email could not be sent. {ayrinti}"
+msgstr "E-posta gönderilemedi. {ayrinti}"
+
+#: imap_account.py
+msgid "Could not connect to the email server: {sunucu}"
+msgstr "E-posta sunucusuna bağlanılamadı: {sunucu}"
+
+#: main_window.py
+msgid "All inboxes"
+msgstr "Tüm gelen kutuları"
+
+#: main_window.py
+msgid "&Email"
+msgstr "&E-posta"
+
+#: main_window.py
+msgid "&List"
+msgstr "&Liste"
+
+#: main_window.py
+msgid "&Accounts"
+msgstr "&Hesaplar"
+
+#: main_window.py
+msgid "&More"
+msgstr "&Diğer"
+
+#: main_window.py
+msgid "Search results"
+msgstr "Arama sonuçları"
+
+#: main_window.py
+msgid "Refreshing"
+msgstr "Yenileniyor"
+
+#: main_window.py
+msgid "Loading"
+msgstr "Yükleniyor"
+
+#: main_window.py
+msgid "all accounts"
+msgstr "tüm hesaplar"
+
+#: main_window.py
+msgid "Searching"
+msgstr "Aranıyor"
+
+#: main_window.py
+msgid "Account removed"
+msgstr "Hesap kaldırıldı"
+
+#: main_window.py
+msgid "Unread"
+msgstr "Okunmadı"
+
+#: main_window.py
+msgid "(No subject)"
+msgstr "(Konu yok)"
+
+#: main_window.py
+msgid "Has attachment"
+msgstr "Ek var"
+
+#: main_window.py
+msgid "{ad}, emails: {sayi}"
+msgstr "{ad}, {sayi} e-posta"
+
+#: main_window.py
+msgid "No accounts added"
+msgstr "Ekli hesap yok"
+
+#: main_window.py
+msgid "No older emails"
+msgstr "Daha eski e-posta yok"
+
+#: main_window.py
+msgid "Search"
+msgstr "Ara"
+
+#: main_window.py
+msgid "No email selected"
+msgstr "Seçili e-posta yok"
+
+#: main_window.py
+msgid "Add an account first"
+msgstr "Önce bir hesap ekleyin"
+
+#: main_window.py
+msgid "Opening draft"
+msgstr "Taslak açılıyor"
+
+#: main_window.py
+msgid "Opening"
+msgstr "Açılıyor"
+
+#: main_window.py
+msgid "Marked as read"
+msgstr "Okundu yapıldı"
+
+#: main_window.py
+msgid "Marked as unread"
+msgstr "Okunmadı yapıldı"
+
+#: main_window.py
+msgid "This email is already in the trash"
+msgstr "Bu e-posta zaten çöp kutusunda"
+
+#: main_window.py
+msgid "Deleted"
+msgstr "Silindi"
+
+#: main_window.py
+msgid "No emails left in the list"
+msgstr "Listede e-posta kalmadı"
+
+#: main_window.py
+msgid "No deletion to undo"
+msgstr "Geri alınacak silme yok"
+
+#: main_window.py
+msgid "Deletion in progress, try again shortly"
+msgstr "Silme sürüyor, biraz sonra yeniden deneyin"
+
+#: main_window.py
+msgid "Deletion undone"
+msgstr "Silme geri alındı"
+
+#: main_window.py
+msgid "Select the account to remove:"
+msgstr "Kaldırılacak hesabı seçin:"
+
+#: main_window.py
+msgid "Remove account"
+msgstr "Hesap kaldır"
+
+#: main_window.py
+msgid "The Google registration file was changed. You need to add your accounts again."
+msgstr "Google kayıt dosyası değiştirildi. Hesaplarınızı yeniden eklemeniz gerekir."
+
+#: main_window.py
+msgid "Status"
+msgstr "Durum"
+
+#: main_window.py
+msgid "Person"
+msgstr "Kişi"
+
+#: main_window.py
+msgid "Subject"
+msgstr "Konu"
+
+#: main_window.py
+msgid "Date"
+msgstr "Tarih"
+
+#: main_window.py
+msgid "Attachment"
+msgstr "Ek"
+
+#: main_window.py
+msgid "Account"
+msgstr "Hesap"
+
+#: main_window.py
+msgid "&Move to trash (Delete)"
+msgstr "&Çöp kutusuna taşı (Delete)"
+
+#: main_window.py
+msgid "&Add account..."
+msgstr "Hesap &ekle..."
+
+#: main_window.py
+msgid "&Remove account..."
+msgstr "Hesap &kaldır..."
+
+#: main_window.py
+msgid "&Change Google registration file..."
+msgstr "&Google kayıt dosyasını değiştir..."
+
+#: main_window.py
+msgid "&Settings..."
+msgstr "&Ayarlar..."
+
+#: main_window.py
+msgid "Folders"
+msgstr "Klasörler"
+
+#: main_window.py
+msgid "Emails"
+msgstr "E-postalar"
+
+#: main_window.py
+msgid "Email text"
+msgstr "E-posta metni"
+
+#: main_window.py
+msgid "You have not added an account yet. Would you like to add one now?"
+msgstr "Henüz ekli hesabınız yok. Şimdi bir hesap eklemek ister misiniz?"
+
+#: main_window.py
+msgid "{ad}, no emails"
+msgstr "{ad}, e-posta yok"
+
+#: main_window.py
+msgid "Search: {metin}"
+msgstr "Arama: {metin}"
+
+#: main_window.py
+msgid "From: {kimden}\nTo: {kime}\nSubject: {konu}\n"
+msgstr "Kimden: {kimden}\nKime: {kime}\nKonu: {konu}\n"
+
+#: main_window.py
+msgid "Email loaded"
+msgstr "E-posta yüklendi"
+
+#: main_window.py
+msgid "&New email"
+msgstr "&Yeni e-posta"
+
+#: main_window.py
+msgid "&Reply"
+msgstr "Y&anıtla"
+
+#: main_window.py
+msgid "Reply &all"
+msgstr "&Tümünü yanıtla"
+
+#: main_window.py
+msgid "&Forward"
+msgstr "&İlet"
+
+#: main_window.py
+msgid "Mark as read &or unread"
+msgstr "&Okundu veya okunmadı yap"
+
+#: main_window.py
+msgid "&Save attachments..."
+msgstr "&Ekleri kaydet..."
+
+#: main_window.py
+msgid "&Undo delete"
+msgstr "&Silmeyi geri al"
+
+#: main_window.py
+msgid "&Close"
+msgstr "&Kapat"
+
+#: main_window.py
+msgid "&Search..."
+msgstr "&Ara..."
+
+#: main_window.py
+msgid "&Refresh"
+msgstr "&Yenile"
+
+#: main_window.py
+msgid "&Load older emails"
+msgstr "&Daha eski e-postaları getir"
+
+#: main_window.py
+msgid "&User guide"
+msgstr "&Kılavuz"
+
+#: main_window.py
+msgid "{ad}, unread: {sayi}"
+msgstr "{ad}, {sayi} okunmamış"
+
+#: main_window.py
+msgid "Older emails added: {sayi}"
+msgstr "{sayi} e-posta daha eklendi"
+
+#: main_window.py
+msgid "Person, subject or word to search for ({nerede}):"
+msgstr "Aranacak kişi, konu veya sözcük ({nerede}):"
+
+#: main_window.py
+msgid "Attachments: {ekler}\n"
+msgstr "Ekler: {ekler}\n"
+
+#: main_window.py
+msgid "(No text)"
+msgstr "(Metin yok)"
+
+#: main_window.py
+msgid "Emails deleted: {sayi}"
+msgstr "{sayi} e-posta silindi"
+
+#: main_window.py
+msgid "The email could not be deleted. {neden}"
+msgstr "E-posta silinemedi. {neden}"
+
+#: main_window.py
+msgid "Remove {adres} from the add-on? Your emails on the server will not be deleted."
+msgstr "{adres} eklentiden kaldırılsın mı? Sunucudaki e-postalarınız silinmez."
+
+#: main_window.py
+msgid "Emails selected: {sayi}"
+msgstr "{sayi} e-posta seçildi"
+
+#: messages.py
+msgid "January"
+msgstr "Ocak"
+
+#: messages.py
+msgid "February"
+msgstr "Şubat"
+
+#: messages.py
+msgid "March"
+msgstr "Mart"
+
+#: messages.py
+msgid "April"
+msgstr "Nisan"
+
+#: messages.py
+msgid "May"
+msgstr "Mayıs"
+
+#: messages.py
+msgid "June"
+msgstr "Haziran"
+
+#: messages.py
+msgid "July"
+msgstr "Temmuz"
+
+#: messages.py
+msgid "August"
+msgstr "Ağustos"
+
+#: messages.py
+msgid "September"
+msgstr "Eylül"
+
+#: messages.py
+msgid "October"
+msgstr "Ekim"
+
+#: messages.py
+msgid "November"
+msgstr "Kasım"
+
+#: messages.py
+msgid "December"
+msgstr "Aralık"
+
+#: messages.py
+msgid "---------- Forwarded email ----------"
+msgstr "---------- İletilen e-posta ----------"
+
+#: messages.py
+msgid "From"
+msgstr "Kimden"
+
+#: messages.py
+msgid "To"
+msgstr "Kime"
+
+#: messages.py
+msgid "Cc"
+msgstr "Bilgi"
+
+#: messages.py
+msgid "Attachments"
+msgstr "Ekler"
+
+#: messages.py
+msgid "Enter at least one recipient."
+msgstr "En az bir alıcı yazın."
+
+#: messages.py
+msgid "The attachments are too large. Their total size cannot exceed about 18 MB."
+msgstr "Ekler çok büyük. Toplam ek boyutu yaklaşık 18 MB'yi geçemez."
+
+#: messages.py
+msgid "{kisi} wrote ({tarih}):"
+msgstr "{tarih} tarihinde {kisi} yazdı:"
+
+#: messages.py
+msgid "Today {saat}"
+msgstr "Bugün {saat}"
+
+#: messages.py
+msgid "Yesterday {saat}"
+msgstr "Dün {saat}"
+
+#: messages.py
+msgid "From: {deger}"
+msgstr "Kimden: {deger}"
+
+#: messages.py
+msgid "Date: {deger}"
+msgstr "Tarih: {deger}"
+
+#: messages.py
+msgid "Subject: {deger}"
+msgstr "Konu: {deger}"
+
+#: messages.py
+msgid "To: {deger}"
+msgstr "Kime: {deger}"
+
+#: messages.py
+msgid "Invalid email address: {adres}"
+msgstr "Geçersiz e-posta adresi: {adres}"
+
+#: messages.py
+msgid "The attachment could not be saved: {ad}"
+msgstr "Ek kaydedilemedi: {ad}"
+
+#: messages.py
+msgid "The attachment could not be read: {ad}"
+msgstr "Ek okunamadı: {ad}"
+
+#: net.py
+msgid "Could not connect to the internet. Check your connection and try again."
+msgstr "İnternet bağlantısı kurulamadı. Bağlantınızı denetleyip yeniden deneyin."
+
+#: notifier.py
+msgid "New email: {kisi}, {konu}"
+msgstr "Yeni e-posta: {kisi}, {konu}"
+
+#: notifier.py
+msgid "New emails: {sayi}"
+msgstr "{sayi} yeni e-posta"
+
+#: reader_window.py
+msgid "Downloading attachments"
+msgstr "Ekler indiriliyor"
+
+#: reader_window.py
+msgid "This email has no attachments"
+msgstr "Bu e-postada ek yok"
+
+#: reader_window.py
+msgid "Select the folder where the attachments will be saved"
+msgstr "Eklerin kaydedileceği klasörü seçin"
+
+#: reader_window.py
+msgid "Attachments saved: {sayi}"
+msgstr "{sayi} ek kaydedildi"
+
+#: reader_window.py
+msgid "The link could not be opened"
+msgstr "Bağlantı açılamadı"
+
+#: google_login.py
+msgid "en"
+msgstr "tr"
+
+#: messages.py
+msgid "."
+msgstr ","

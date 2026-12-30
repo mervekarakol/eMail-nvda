@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>E Mail User Guide</title>
+</head>
+<body>
+<h1>E Mail User Guide</h1>
+<p>E Mail lets you use your email accounts inside NVDA in one simple window. You can add several accounts. To open it, press <strong>NVDA+Shift+period</strong>, or choose Tools, E Mail in the NVDA menu.</p>
+
+<h2>Adding a Gmail account (recommended way)</h2>
+<p>This uses Google's 16-letter app password. The sign-in stays valid until you revoke the password or change your Google account password.</p>
+<ol>
+<li><a href="https://myaccount.google.com/signinoptions/twosv">2-Step Verification</a> must be turned on for the account.</li>
+<li>In the Accounts menu choose Add account, then "Gmail (with app password)".</li>
+<li>Type your email address and press the "Open app password page" button.</li>
+<li>Check that the page opened with the right account. Type "E Mail" as the app name, press Create and copy the 16-letter password.</li>
+<li>Return to the add-on, paste the password and press OK.</li>
+</ol>
+<p>If the account was already added with browser sign-in, you do not need to remove it. Adding the same address this way replaces the old one.</p>
+
+<h2>The other way: Google registration for browser sign-in</h2>
+<p>Skip this section if you use an app password. This is done once and is free. The same registration works for all your Gmail accounts. Names on Google's pages may change over time.</p>
+<ol>
+<li>Open the <a href="https://console.cloud.google.com/projectcreate">Google Cloud project creation page</a>, type "E Mail" as the project name and create it.</li>
+<li>Open the <a href="https://console.cloud.google.com/apis/library/gmail.googleapis.com">Gmail API page</a>, check that the "E Mail" project is selected at the top and press Enable.</li>
+<li>Open the <a href="https://console.cloud.google.com/auth/overview">Google Auth Platform page</a> and press Get started. Type "E Mail" as the app name, select your own address, choose External as the audience and finish.</li>
+<li>On the <a href="https://console.cloud.google.com/auth/audience">Audience page</a> press Publish app. Google may ask for a home page and a privacy policy address. If you cannot publish, add your accounts as test users on the same page. While the app stays in "Testing", your sign-in expires every 7 days.</li>
+<li>On the <a href="https://console.cloud.google.com/auth/clients">Clients page</a> press Create client. Choose <strong>Desktop app</strong> as the application type and create it.</li>
+<li>Download the JSON file in the window that opens. The secret may not be shown again after you close that window, so download the file right away.</li>
+</ol>
+<p>Do not share this file with anyone. The add-on reads it and stores it encrypted. You can delete the downloaded file after adding your account.</p>
+
+<h2>Adding an account with browser sign-in</h2>
+<ol>
+<li>In the E Mail window press Alt, choose Add account in the Accounts menu, then "Gmail (browser sign-in)".</li>
+<li>The first time you are asked, press Yes and select the Google registration file.</li>
+<li>The Google sign-in page opens in your browser. Sign in to your account.</li>
+<li>Google warns that the app is not verified. Because it is your own registration, you can press Advanced and then the link to go to E Mail.</li>
+<li>If there is a Gmail permission check box, check it and press Continue.</li>
+<li>When you see the "Sign-in complete" page, return to the E Mail window.</li>
+</ol>
+<p>You type your password only on Google's page; the add-on never sees it. Repeat the same steps to add another account.</p>
+
+<h2>Adding a Yandex account</h2>
+<p>This uses an app password from Yandex, not your normal Yandex password. Names on Yandex's pages may change over time.</p>
+<ol>
+<li>In your browser open the <a href="https://mail.yandex.com/#setup/client">email clients settings of Yandex Mail</a> and sign in with the account you want to add.</li>
+<li>Check the box for access from the imap.yandex.com server via IMAP and the "App passwords and OAuth tokens" box, then save.</li>
+<li>In the E Mail window choose Add account in the Accounts menu, then "Yandex".</li>
+<li>Type your email address and press the "Open app password page" button.</li>
+<li>On the page that opens, choose to create an app password. Select "Mail" as the type, type "E Mail" as the name and press Next.</li>
+<li>Copy the password right away; Yandex shows it only once.</li>
+<li>Return to the add-on, paste the password and press OK.</li>
+</ol>
+<p>Yandex says that a new app password may take 2 to 3 hours to become active. If you cannot sign in, keep the password in a safe place and try again later.</p>
+
+<h2>Adding a Yahoo account</h2>
+<p>This uses an app password from Yahoo, not your normal Yahoo password. Names on Yahoo's pages may change over time.</p>
+<ol>
+<li>In the E Mail window choose Add account in the Accounts menu, then "Yahoo".</li>
+<li>Type your email address and press the "Open app password page" button.</li>
+<li>On the <a href="https://login.yahoo.com/account/security">Yahoo account security page</a> that opens, sign in with the account you want to add.</li>
+<li>Under "External connections" press "Create app password".</li>
+<li>Type "E Mail" as the app name, press "Generate password" and copy the password shown.</li>
+<li>Return to the add-on, paste the password and press OK.</li>
+</ol>
+<p>Yahoo does not offer app passwords for every account. If the option is not on the page, it is not available for your account. Yahoo recommends opening the page in a browser you have used to sign in for several days, not in a private window.</p>
+
+<h2>Adding an iCloud account</h2>
+<p>This uses an app-specific password from Apple, not your Apple Account password. Two-factor authentication must be turned on for your Apple Account. Names on Apple's pages may change over time.</p>
+<ol>
+<li>In the E Mail window choose Add account in the Accounts menu, then "iCloud".</li>
+<li>Type your iCloud email address (for example, one ending in @icloud.com) and press the "Open app password page" button.</li>
+<li>On the <a href="https://account.apple.com/account/manage">Apple Account page</a> that opens, sign in to your account.</li>
+<li>In the "Sign-In and Security" section choose "App-Specific Passwords".</li>
+<li>Choose "Generate an app-specific password", type "E Mail" as the name and complete the steps on the screen.</li>
+<li>Copy the password shown. Return to the add-on, paste it and press OK.</li>
+</ol>
+<p>If you change the main password of your Apple Account, app-specific passwords are revoked. In that case get a new one and add the account again.</p>
+
+<h2>Other accounts</h2>
+<p>For an IMAP account that is not in the list, choose Other in the Add account window and type your address and password. Some providers ask for an app password here too instead of your normal password. If you leave the server fields blank, the add-on tries to find the server from your domain name; only the domain name is sent to Mozilla's database for this. Outlook and Hotmail are not supported yet.</p>
+
+<h2>The window</h2>
+<p>Tab moves between three areas:</p>
+<ul>
+<li><strong>Folders:</strong> At the top is "All inboxes", which shows the emails of all accounts together. Each account is listed below it. Press Right arrow to open an account's folders.</li>
+<li><strong>Emails:</strong> The emails in the selected folder. Enter opens an email like a web page, where you can move between headings and links with NVDA's keys.</li>
+<li><strong>Email text:</strong> The plain text of the selected email. The cursor is at the start of the text; press Up arrow to reach the sender and subject.</li>
+</ul>
+<p>An email counts as read when you enter its text or open it with Enter. Moving through the list does not mark it as read.</p>
+
+<h2>Keyboard shortcuts</h2>
+<table>
+<caption>Main window</caption>
+<thead><tr><th scope="col">Key</th><th scope="col">Action</th></tr></thead>
+<tbody>
+<tr><td>Ctrl+N</td><td>New email</td></tr>
+<tr><td>Ctrl+R</td><td>Reply</td></tr>
+<tr><td>Ctrl+Shift+R</td><td>Reply all</td></tr>
+<tr><td>Ctrl+Shift+F</td><td>Forward</td></tr>
+<tr><td>Ctrl+U</td><td>Mark as read or unread</td></tr>
+<tr><td>Ctrl+S</td><td>Save attachments</td></tr>
+<tr><td>Delete</td><td>Move to trash (in the list)</td></tr>
+<tr><td>Ctrl+Z</td><td>Undo the last deletion</td></tr>
+<tr><td>Shift+arrow, Ctrl+A</td><td>Select several emails (in the list)</td></tr>
+<tr><td>Ctrl+F</td><td>Search in the selected account, or in all accounts if "All inboxes" is selected</td></tr>
+<tr><td>F5</td><td>Refresh</td></tr>
+<tr><td>Shift+F5</td><td>Load older emails</td></tr>
+<tr><td>F1</td><td>This guide</td></tr>
+<tr><td>Escape</td><td>Leave the search, return from the text to the list, or close the window</td></tr>
+</tbody>
+</table>
+<table>
+<caption>Writing window</caption>
+<thead><tr><th scope="col">Key</th><th scope="col">Action</th></tr></thead>
+<tbody>
+<tr><td>Ctrl+Enter</td><td>Send</td></tr>
+<tr><td>Ctrl+S</td><td>Save as draft</td></tr>
+<tr><td>Delete</td><td>Remove the selected attachment (in the attachment list)</td></tr>
+<tr><td>Escape</td><td>Close; if you have written something, you are asked whether to save it as a draft</td></tr>
+</tbody>
+</table>
+<p>Separate several recipients with commas or semicolons. You can change the shortcut that opens the window in the NVDA menu, Preferences, Input gestures. In NVDA's laptop keyboard layout NVDA+Shift+period is the command that reads the current line; if you use that layout, assign another shortcut.</p>
+
+<h2>Settings</h2>
+<p>The Settings window in the More menu has three options: new email notification (off, sound, speech), number of emails to list, and signature. New emails are checked once a minute.</p>
+
+<h2>Good to know</h2>
+<ul>
+<li>Emails are not stored on the computer, so an internet connection is required.</li>
+<li>Sign-in keys are encrypted for your Windows account. On another computer you need to add your accounts again.</li>
+<li>Images are not shown, only their descriptions are read. This way senders cannot use images to track that you opened an email.</li>
+<li>Emails are written as plain text. If you save a draft here that was formatted on the web, its formatting is lost.</li>
+<li>What you write is quietly saved to Drafts once a minute. If you answer No when closing the window, the automatically created draft is deleted. If you opened an existing draft, the last automatic save remains. There is no automatic saving if attachments exceed 5 MB; save with Ctrl+S yourself.</li>
+<li>The total size of attachments cannot exceed about 18 MB.</li>
+</ul>
+
+<h2>License</h2>
+<p>Copyright © 2026 Merve Karakol.</p>
+<p>E Mail is free software. You can use, modify and distribute it under the terms of the GNU General Public License (GPL) version 2. It comes with no warranty. The full text is in the add-on's LICENSE.txt file and <a href="https://www.gnu.org/licenses/old-licenses/gpl-2.0.html">on the GNU website</a>.</p>
+<p>The imaplib and smtplib modules in the add-on are taken from Python and are covered by the Python license. Its text is in the PYTHON_LICENSE.txt file in the vendor folder.</p>
+</body>
+</html>

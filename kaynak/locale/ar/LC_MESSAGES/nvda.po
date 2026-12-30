@@ -1,0 +1,871 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: eMail 0.3.0\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: __init__.py
+msgid "E Mail"
+msgstr "E Mail"
+
+#: __init__.py
+msgid "&E Mail"
+msgstr "&E Mail"
+
+#: __init__.py
+msgid "Opens the E Mail window"
+msgstr "فتح نافذة E Mail"
+
+#: __init__.py
+msgid "E Mail could not be opened. See the NVDA log for details."
+msgstr "تعذر فتح E Mail. راجع التفاصيل في سجل NVDA."
+
+#: common.py
+msgid "An unexpected error occurred. See the NVDA log for details."
+msgstr "حدث خطأ غير متوقع. راجع التفاصيل في سجل NVDA."
+
+#: compose_window.py
+msgid "&To:"
+msgstr "&إلى:"
+
+#: compose_window.py
+msgid "&Cc:"
+msgstr "&نسخة:"
+
+#: compose_window.py
+msgid "&Bcc:"
+msgstr "ن&سخة مخفية:"
+
+#: compose_window.py
+msgid "&Subject:"
+msgstr "الم&وضوع:"
+
+#: compose_window.py
+msgid "Sending"
+msgstr "جار الإرسال"
+
+#: compose_window.py
+msgid "&From:"
+msgstr "&من:"
+
+#: compose_window.py
+msgid "A&dd attachment..."
+msgstr "إ&ضافة مرفق..."
+
+#: compose_window.py
+msgid "&Remove attachment"
+msgstr "إ&زالة المرفق"
+
+#: compose_window.py
+msgid "Send (Ctrl+Enter)"
+msgstr "إرسال (Ctrl+Enter)"
+
+#: compose_window.py
+msgid "Sa&ve as draft"
+msgstr "&حفظ كمسودة"
+
+#: compose_window.py
+msgid "C&ancel"
+msgstr "إ&لغاء"
+
+#: compose_window.py
+msgid "Select files to attach"
+msgstr "اختر الملفات المراد إرفاقها"
+
+#: compose_window.py
+msgid "No attachment to remove"
+msgstr "لا يوجد مرفق لإزالته"
+
+#: compose_window.py
+msgid "Draft saved"
+msgstr "تم حفظ المسودة"
+
+#: compose_window.py
+msgid "Operation in progress, please wait"
+msgstr "العملية جارية، يرجى الانتظار"
+
+#: compose_window.py
+msgid "Save what you have written as a draft?"
+msgstr "هل تريد حفظ ما كتبته كمسودة؟"
+
+#: compose_window.py
+msgid "Reply"
+msgstr "رد"
+
+#: compose_window.py
+msgid "Forward"
+msgstr "إعادة توجيه"
+
+#: compose_window.py
+msgid "Draft"
+msgstr "مسودة"
+
+#: compose_window.py
+msgid "&Message:"
+msgstr "&الرسالة:"
+
+#: compose_window.py
+msgid "Attac&hments:"
+msgstr "الم&رفقات:"
+
+#: compose_window.py
+msgid "The selected file could not be read."
+msgstr "تعذرت قراءة الملف المحدد."
+
+#: compose_window.py
+msgid "Files added: {sayi}"
+msgstr "عدد الملفات المضافة: {sayi}"
+
+#: compose_window.py
+msgid "{ad} removed"
+msgstr "تمت إزالة {ad}"
+
+#: compose_window.py
+msgid "The subject is empty. Send anyway?"
+msgstr "الموضوع فارغ. هل تريد الإرسال على أي حال؟"
+
+#: compose_window.py
+msgid "Email sent"
+msgstr "تم إرسال الرسالة"
+
+#: compose_window.py
+msgid "The draft could not be saved automatically"
+msgstr "تعذر حفظ المسودة تلقائيا"
+
+#: compose_window.py
+msgid "New email"
+msgstr "رسالة جديدة"
+
+#: compose_window.py
+msgid "The email was sent, but there was a problem. {uyari}"
+msgstr "تم إرسال الرسالة، ولكن حدثت مشكلة. {uyari}"
+
+#: dialogs.py
+msgid "Gmail (with app password)"
+msgstr "Gmail (بكلمة مرور التطبيق)"
+
+#: dialogs.py
+msgid "Gmail (browser sign-in)"
+msgstr "Gmail (تسجيل الدخول من المتصفح)"
+
+#: dialogs.py
+msgid "Other"
+msgstr "أخرى"
+
+#: dialogs.py
+msgid "Off"
+msgstr "متوقف"
+
+#: dialogs.py
+msgid "Sound"
+msgstr "صوت"
+
+#: dialogs.py
+msgid "Speech"
+msgstr "نطق"
+
+#: dialogs.py
+msgid "&Email address:"
+msgstr "&عنوان البريد الإلكتروني:"
+
+#: dialogs.py
+msgid "Checking account"
+msgstr "جار التحقق من الحساب"
+
+#: dialogs.py
+msgid "The user guide could not be found."
+msgstr "لم يتم العثور على دليل المستخدم."
+
+#: dialogs.py
+msgid "Select the Google registration file"
+msgstr "اختر ملف تسجيل Google"
+
+#: dialogs.py
+msgid "Select your email provider:"
+msgstr "اختر مزود البريد الإلكتروني:"
+
+#: dialogs.py
+msgid "Add account"
+msgstr "إضافة حساب"
+
+#: dialogs.py
+msgid "Adding a Gmail account requires a Google registration file once.\nIf you have the file, press Yes to select it. To read how to get it, press No."
+msgstr "تتطلب إضافة حساب Gmail ملف تسجيل Google لمرة واحدة.\nإذا كان الملف لديك فاضغط نعم لاختياره. ولقراءة كيفية الحصول عليه اضغط لا."
+
+#: dialogs.py
+msgid "Settings"
+msgstr "الإعدادات"
+
+#: dialogs.py
+msgid "Add Gmail account"
+msgstr "إضافة حساب Gmail"
+
+#: dialogs.py
+msgid "The Google sign-in page is opening in your browser. Sign in to your account there and grant permission. This window will close by itself when finished."
+msgstr "يتم فتح صفحة تسجيل الدخول إلى Google في متصفحك. سجل الدخول إلى حسابك وامنح الإذن. ستغلق هذه النافذة تلقائيا عند الانتهاء."
+
+#: dialogs.py
+msgid "Cancel"
+msgstr "إلغاء"
+
+#: dialogs.py
+msgid "&App password:"
+msgstr "كلمة &مرور التطبيق:"
+
+#: dialogs.py
+msgid "&Password:"
+msgstr "&كلمة المرور:"
+
+#: dialogs.py
+msgid "&Incoming server (detected if left blank):"
+msgstr "&خادم البريد الوارد (يكتشف تلقائيا إذا ترك فارغا):"
+
+#: dialogs.py
+msgid "&Outgoing server (detected if left blank):"
+msgstr "خادم &البريد الصادر (يكتشف تلقائيا إذا ترك فارغا):"
+
+#: dialogs.py
+msgid "Enter a valid email address."
+msgstr "أدخل عنوان بريد إلكتروني صالحا."
+
+#: dialogs.py
+msgid "Enter the password."
+msgstr "أدخل كلمة المرور."
+
+#: dialogs.py
+msgid "This is not a valid Google registration file. Make sure you selected \"Desktop app\" as the client type on Google."
+msgstr "هذا ليس ملف تسجيل Google صالحا. تأكد من اختيار \"تطبيق سطح المكتب\" كنوع العميل في Google."
+
+#: dialogs.py
+msgid "&New email notification:"
+msgstr "&إشعار الرسائل الجديدة:"
+
+#: dialogs.py
+msgid "Number &of emails to list:"
+msgstr "&عدد الرسائل المعروضة:"
+
+#: dialogs.py
+msgid "&Signature:"
+msgstr "&التوقيع:"
+
+#: dialogs.py
+msgid "Ope&n app password page"
+msgstr "&فتح صفحة كلمات مرور التطبيقات"
+
+#: dialogs.py
+msgid "Google registration file"
+msgstr "ملف تسجيل Google"
+
+#: dialogs.py
+msgid "{adres} added"
+msgstr "تمت إضافة {adres}"
+
+#: dialogs.py
+msgid "Add account: {ad}"
+msgstr "إضافة حساب: {ad}"
+
+#: gmail.py
+msgid "Inbox"
+msgstr "البريد الوارد"
+
+#: gmail.py
+msgid "Starred"
+msgstr "المميزة بنجمة"
+
+#: gmail.py
+msgid "Sent"
+msgstr "المرسلة"
+
+#: gmail.py
+msgid "Drafts"
+msgstr "المسودات"
+
+#: gmail.py
+msgid "All Mail"
+msgstr "كل الرسائل"
+
+#: gmail.py
+msgid "Spam"
+msgstr "البريد المزعج"
+
+#: gmail.py
+msgid "Trash"
+msgstr "سلة المهملات"
+
+#: gmail.py
+msgid "Google's per-minute request limit was reached. Wait a minute and refresh with F5."
+msgstr "تم بلوغ حد طلبات Google في الدقيقة. انتظر دقيقة ثم حدث باستخدام F5."
+
+#: gmail.py
+msgid "The Google sign-in is not valid. Add the account again."
+msgstr "تسجيل الدخول إلى Google غير صالح. أضف الحساب من جديد."
+
+#: gmail.py
+msgid "The Gmail API is not enabled in your Google project. See the setup steps in the user guide."
+msgstr "واجهة Gmail API غير مفعلة في مشروع Google الخاص بك. راجع خطوات الإعداد في الدليل."
+
+#: gmail.py
+msgid "The email was not found. It may have been deleted or moved."
+msgstr "لم يتم العثور على الرسالة. ربما تم حذفها أو نقلها."
+
+#: gmail.py
+msgid "The draft was not found. Refresh the list."
+msgstr "لم يتم العثور على المسودة. حدث القائمة."
+
+#: gmail.py
+msgid "The sign-in information for this account could not be read. Add the account again."
+msgstr "تعذرت قراءة بيانات تسجيل الدخول لهذا الحساب. أضف الحساب من جديد."
+
+#: gmail.py
+msgid "Gmail error {kod}. {ayrinti}"
+msgstr "خطأ Gmail {kod}. {ayrinti}"
+
+#: gmail.py
+msgid "unnamed attachment"
+msgstr "مرفق بلا اسم"
+
+#: gmail.py
+msgid "forwarded email"
+msgstr "رسالة معاد توجيهها"
+
+#: google_login.py
+msgid "Sign-in complete"
+msgstr "اكتمل تسجيل الدخول"
+
+#: google_login.py
+msgid "You can close this tab and return to the E Mail window."
+msgstr "يمكنك إغلاق علامة التبويب هذه والعودة إلى نافذة E Mail."
+
+#: google_login.py
+msgid "Not signed in"
+msgstr "لم يتم تسجيل الدخول"
+
+#: google_login.py
+msgid "Permission was not granted. You can close this tab and try again from the E Mail window."
+msgstr "لم يمنح الإذن. يمكنك إغلاق علامة التبويب هذه والمحاولة مجددا من نافذة E Mail."
+
+#: google_login.py
+msgid "Permission to access the Google account was not granted."
+msgstr "لم يمنح إذن الوصول إلى حساب Google."
+
+#: google_login.py
+msgid "The Gmail access permission was not checked. Try again and check the permission box."
+msgstr "لم يتم تحديد إذن الوصول إلى Gmail. حاول مجددا وحدد مربع الإذن."
+
+#: google_login.py
+msgid "Google did not provide a permanent sign-in key. Try again."
+msgstr "لم يقدم Google مفتاح دخول دائما. حاول مجددا."
+
+#: google_login.py
+msgid "The Google session has expired or permission was removed. Add the account again."
+msgstr "انتهت جلسة Google أو أزيل الإذن. أضف الحساب من جديد."
+
+#: google_login.py
+msgid "The Google app registration is not valid. Select the Google registration file again."
+msgstr "تسجيل تطبيق Google غير صالح. اختر ملف تسجيل Google من جديد."
+
+#: google_login.py
+msgid "Sign-in was not completed within five minutes. Try again."
+msgstr "لم يكتمل تسجيل الدخول خلال خمس دقائق. حاول مجددا."
+
+#: google_login.py
+msgid "Google sign-in did not respond (error {kod})."
+msgstr "لم يستجب تسجيل الدخول إلى Google (خطأ {kod})."
+
+#: imap_account.py
+msgid "The required folder was not found in this account."
+msgstr "لم يتم العثور على المجلد المطلوب في هذا الحساب."
+
+#: imap_account.py
+msgid "The folder has changed on the server. Refresh with F5 and try again."
+msgstr "تغير المجلد على الخادم. حدث باستخدام F5 وحاول مجددا."
+
+#: imap_account.py
+msgid "This server does not support undoing deletion. The email is in the Trash folder."
+msgstr "لا يدعم هذا الخادم التراجع عن الحذف. الرسالة موجودة في سلة المهملات."
+
+#: imap_account.py
+msgid "Could not sign in. Check the address and the app password."
+msgstr "تعذر تسجيل الدخول. تحقق من العنوان وكلمة مرور التطبيق."
+
+#: imap_account.py
+msgid "Could not sign in to the outgoing server. Check the app password."
+msgstr "تعذر تسجيل الدخول إلى خادم البريد الصادر. تحقق من كلمة مرور التطبيق."
+
+#: imap_account.py
+msgid "These addresses were not accepted: {adresler}"
+msgstr "لم تقبل هذه العناوين: {adresler}"
+
+#: imap_account.py
+msgid "The draft was saved but could not be found on the server."
+msgstr "تم حفظ المسودة ولكن لم يتم العثور عليها على الخادم."
+
+#: imap_account.py
+msgid "The email server rejected the request. {ayrinti}"
+msgstr "رفض خادم البريد الطلب. {ayrinti}"
+
+#: imap_account.py
+msgid "Could not connect to the outgoing server: {sunucu}"
+msgstr "تعذر الاتصال بخادم البريد الصادر: {sunucu}"
+
+#: imap_account.py
+msgid "The server did not accept the recipient addresses: {adresler}"
+msgstr "لم يقبل الخادم عناوين المستلمين: {adresler}"
+
+#: imap_account.py
+msgid "The email could not be sent. {ayrinti}"
+msgstr "تعذر إرسال الرسالة. {ayrinti}"
+
+#: imap_account.py
+msgid "Could not connect to the email server: {sunucu}"
+msgstr "تعذر الاتصال بخادم البريد: {sunucu}"
+
+#: main_window.py
+msgid "All inboxes"
+msgstr "كل صناديق الوارد"
+
+#: main_window.py
+msgid "&Email"
+msgstr "&البريد"
+
+#: main_window.py
+msgid "&List"
+msgstr "ا&لقائمة"
+
+#: main_window.py
+msgid "&Accounts"
+msgstr "ال&حسابات"
+
+#: main_window.py
+msgid "&More"
+msgstr "ال&مزيد"
+
+#: main_window.py
+msgid "Search results"
+msgstr "نتائج البحث"
+
+#: main_window.py
+msgid "Refreshing"
+msgstr "جار التحديث"
+
+#: main_window.py
+msgid "Loading"
+msgstr "جار التحميل"
+
+#: main_window.py
+msgid "all accounts"
+msgstr "كل الحسابات"
+
+#: main_window.py
+msgid "Searching"
+msgstr "جار البحث"
+
+#: main_window.py
+msgid "Account removed"
+msgstr "تمت إزالة الحساب"
+
+#: main_window.py
+msgid "Unread"
+msgstr "غير مقروءة"
+
+#: main_window.py
+msgid "(No subject)"
+msgstr "(بلا موضوع)"
+
+#: main_window.py
+msgid "Has attachment"
+msgstr "بها مرفق"
+
+#: main_window.py
+msgid "{ad}, emails: {sayi}"
+msgstr "{ad}، عدد الرسائل: {sayi}"
+
+#: main_window.py
+msgid "No accounts added"
+msgstr "لا توجد حسابات مضافة"
+
+#: main_window.py
+msgid "No older emails"
+msgstr "لا توجد رسائل أقدم"
+
+#: main_window.py
+msgid "Search"
+msgstr "بحث"
+
+#: main_window.py
+msgid "No email selected"
+msgstr "لم يتم تحديد رسالة"
+
+#: main_window.py
+msgid "Add an account first"
+msgstr "أضف حسابا أولا"
+
+#: main_window.py
+msgid "Opening draft"
+msgstr "جار فتح المسودة"
+
+#: main_window.py
+msgid "Opening"
+msgstr "جار الفتح"
+
+#: main_window.py
+msgid "Marked as read"
+msgstr "تم التعليم كمقروءة"
+
+#: main_window.py
+msgid "Marked as unread"
+msgstr "تم التعليم كغير مقروءة"
+
+#: main_window.py
+msgid "This email is already in the trash"
+msgstr "هذه الرسالة موجودة بالفعل في سلة المهملات"
+
+#: main_window.py
+msgid "Deleted"
+msgstr "تم الحذف"
+
+#: main_window.py
+msgid "No emails left in the list"
+msgstr "لم تبق رسائل في القائمة"
+
+#: main_window.py
+msgid "No deletion to undo"
+msgstr "لا يوجد حذف للتراجع عنه"
+
+#: main_window.py
+msgid "Deletion in progress, try again shortly"
+msgstr "الحذف جار، حاول مجددا بعد قليل"
+
+#: main_window.py
+msgid "Deletion undone"
+msgstr "تم التراجع عن الحذف"
+
+#: main_window.py
+msgid "Select the account to remove:"
+msgstr "اختر الحساب المراد إزالته:"
+
+#: main_window.py
+msgid "Remove account"
+msgstr "إزالة حساب"
+
+#: main_window.py
+msgid "The Google registration file was changed. You need to add your accounts again."
+msgstr "تم تغيير ملف تسجيل Google. يجب إضافة حساباتك من جديد."
+
+#: main_window.py
+msgid "Status"
+msgstr "الحالة"
+
+#: main_window.py
+msgid "Person"
+msgstr "الشخص"
+
+#: main_window.py
+msgid "Subject"
+msgstr "الموضوع"
+
+#: main_window.py
+msgid "Date"
+msgstr "التاريخ"
+
+#: main_window.py
+msgid "Attachment"
+msgstr "المرفق"
+
+#: main_window.py
+msgid "Account"
+msgstr "الحساب"
+
+#: main_window.py
+msgid "&Move to trash (Delete)"
+msgstr "&نقل إلى سلة المهملات (Delete)"
+
+#: main_window.py
+msgid "&Add account..."
+msgstr "&إضافة حساب..."
+
+#: main_window.py
+msgid "&Remove account..."
+msgstr "إزالة &حساب..."
+
+#: main_window.py
+msgid "&Change Google registration file..."
+msgstr "&تغيير ملف تسجيل Google..."
+
+#: main_window.py
+msgid "&Settings..."
+msgstr "&الإعدادات..."
+
+#: main_window.py
+msgid "Folders"
+msgstr "المجلدات"
+
+#: main_window.py
+msgid "Emails"
+msgstr "الرسائل"
+
+#: main_window.py
+msgid "Email text"
+msgstr "نص الرسالة"
+
+#: main_window.py
+msgid "You have not added an account yet. Would you like to add one now?"
+msgstr "لم تضف حسابا بعد. هل تريد إضافة حساب الآن؟"
+
+#: main_window.py
+msgid "{ad}, no emails"
+msgstr "{ad}، لا توجد رسائل"
+
+#: main_window.py
+msgid "Search: {metin}"
+msgstr "بحث: {metin}"
+
+#: main_window.py
+msgid "From: {kimden}\nTo: {kime}\nSubject: {konu}\n"
+msgstr "من: {kimden}\nإلى: {kime}\nالموضوع: {konu}\n"
+
+#: main_window.py
+msgid "Email loaded"
+msgstr "تم تحميل الرسالة"
+
+#: main_window.py
+msgid "&New email"
+msgstr "رسالة &جديدة"
+
+#: main_window.py
+msgid "&Reply"
+msgstr "&رد"
+
+#: main_window.py
+msgid "Reply &all"
+msgstr "رد &على الكل"
+
+#: main_window.py
+msgid "&Forward"
+msgstr "إعادة &توجيه"
+
+#: main_window.py
+msgid "Mark as read &or unread"
+msgstr "تعليم &كمقروءة أو غير مقروءة"
+
+#: main_window.py
+msgid "&Save attachments..."
+msgstr "&حفظ المرفقات..."
+
+#: main_window.py
+msgid "&Undo delete"
+msgstr "تراجع عن &الحذف"
+
+#: main_window.py
+msgid "&Close"
+msgstr "&إغلاق"
+
+#: main_window.py
+msgid "&Search..."
+msgstr "&بحث..."
+
+#: main_window.py
+msgid "&Refresh"
+msgstr "&تحديث"
+
+#: main_window.py
+msgid "&Load older emails"
+msgstr "تحميل &رسائل أقدم"
+
+#: main_window.py
+msgid "&User guide"
+msgstr "&دليل المستخدم"
+
+#: main_window.py
+msgid "{ad}, unread: {sayi}"
+msgstr "{ad}، غير المقروءة: {sayi}"
+
+#: main_window.py
+msgid "Older emails added: {sayi}"
+msgstr "عدد الرسائل الأقدم المضافة: {sayi}"
+
+#: main_window.py
+msgid "Person, subject or word to search for ({nerede}):"
+msgstr "الشخص أو الموضوع أو الكلمة المراد البحث عنها ({nerede}):"
+
+#: main_window.py
+msgid "Attachments: {ekler}\n"
+msgstr "المرفقات: {ekler}\n"
+
+#: main_window.py
+msgid "(No text)"
+msgstr "(بلا نص)"
+
+#: main_window.py
+msgid "Emails deleted: {sayi}"
+msgstr "عدد الرسائل المحذوفة: {sayi}"
+
+#: main_window.py
+msgid "The email could not be deleted. {neden}"
+msgstr "تعذر حذف الرسالة. {neden}"
+
+#: main_window.py
+msgid "Remove {adres} from the add-on? Your emails on the server will not be deleted."
+msgstr "هل تريد إزالة {adres} من الإضافة؟ لن تحذف رسائلك من الخادم."
+
+#: main_window.py
+msgid "Emails selected: {sayi}"
+msgstr "عدد الرسائل المحددة: {sayi}"
+
+#: messages.py
+msgid "January"
+msgstr "يناير"
+
+#: messages.py
+msgid "February"
+msgstr "فبراير"
+
+#: messages.py
+msgid "March"
+msgstr "مارس"
+
+#: messages.py
+msgid "April"
+msgstr "أبريل"
+
+#: messages.py
+msgid "May"
+msgstr "مايو"
+
+#: messages.py
+msgid "June"
+msgstr "يونيو"
+
+#: messages.py
+msgid "July"
+msgstr "يوليو"
+
+#: messages.py
+msgid "August"
+msgstr "أغسطس"
+
+#: messages.py
+msgid "September"
+msgstr "سبتمبر"
+
+#: messages.py
+msgid "October"
+msgstr "أكتوبر"
+
+#: messages.py
+msgid "November"
+msgstr "نوفمبر"
+
+#: messages.py
+msgid "December"
+msgstr "ديسمبر"
+
+#: messages.py
+msgid "---------- Forwarded email ----------"
+msgstr "---------- رسالة معاد توجيهها ----------"
+
+#: messages.py
+msgid "From"
+msgstr "من"
+
+#: messages.py
+msgid "To"
+msgstr "إلى"
+
+#: messages.py
+msgid "Cc"
+msgstr "نسخة"
+
+#: messages.py
+msgid "Attachments"
+msgstr "المرفقات"
+
+#: messages.py
+msgid "Enter at least one recipient."
+msgstr "أدخل مستلما واحدا على الأقل."
+
+#: messages.py
+msgid "The attachments are too large. Their total size cannot exceed about 18 MB."
+msgstr "المرفقات كبيرة جدا. لا يمكن أن يتجاوز حجمها الإجمالي نحو 18 ميغابايت."
+
+#: messages.py
+msgid "{kisi} wrote ({tarih}):"
+msgstr "كتب {kisi} ({tarih}):"
+
+#: messages.py
+msgid "Today {saat}"
+msgstr "اليوم {saat}"
+
+#: messages.py
+msgid "Yesterday {saat}"
+msgstr "أمس {saat}"
+
+#: messages.py
+msgid "From: {deger}"
+msgstr "من: {deger}"
+
+#: messages.py
+msgid "Date: {deger}"
+msgstr "التاريخ: {deger}"
+
+#: messages.py
+msgid "Subject: {deger}"
+msgstr "الموضوع: {deger}"
+
+#: messages.py
+msgid "To: {deger}"
+msgstr "إلى: {deger}"
+
+#: messages.py
+msgid "Invalid email address: {adres}"
+msgstr "عنوان بريد إلكتروني غير صالح: {adres}"
+
+#: messages.py
+msgid "The attachment could not be saved: {ad}"
+msgstr "تعذر حفظ المرفق: {ad}"
+
+#: messages.py
+msgid "The attachment could not be read: {ad}"
+msgstr "تعذرت قراءة المرفق: {ad}"
+
+#: net.py
+msgid "Could not connect to the internet. Check your connection and try again."
+msgstr "تعذر الاتصال بالإنترنت. تحقق من اتصالك وحاول مجددا."
+
+#: notifier.py
+msgid "New email: {kisi}, {konu}"
+msgstr "رسالة جديدة: {kisi}، {konu}"
+
+#: notifier.py
+msgid "New emails: {sayi}"
+msgstr "عدد الرسائل الجديدة: {sayi}"
+
+#: reader_window.py
+msgid "Downloading attachments"
+msgstr "جار تنزيل المرفقات"
+
+#: reader_window.py
+msgid "This email has no attachments"
+msgstr "لا تحتوي هذه الرسالة على مرفقات"
+
+#: reader_window.py
+msgid "Select the folder where the attachments will be saved"
+msgstr "اختر المجلد الذي ستحفظ فيه المرفقات"
+
+#: reader_window.py
+msgid "Attachments saved: {sayi}"
+msgstr "عدد المرفقات المحفوظة: {sayi}"
+
+#: reader_window.py
+msgid "The link could not be opened"
+msgstr "تعذر فتح الرابط"
+
+#: google_login.py
+msgid "en"
+msgstr "ar"
+
+#: messages.py
+msgid "."
+msgstr "."

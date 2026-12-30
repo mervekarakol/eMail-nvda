@@ -1,0 +1,13 @@
+# Paketler GitHub'da Releases bölümünden dağıtılır
+*.nvda-addon
+
+# Yalnızca yerelde kalan ses denemeleri
+ses-ornekleri/
+
+# Python geçici dosyaları
+__pycache__/
+*.pyc
+
+# Google istemci dosyaları asla paylaşılmamalı
+client_secret*.json
+credentials*.json
